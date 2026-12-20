@@ -1,0 +1,47 @@
+{
+  "dataset": "7Scenes chess seq-01",
+  "stride": 5,
+  "cap": 200,
+  "frames": 200,
+  "checkpoint": "robbyant/lingbot-map lingbot-map.pt",
+  "code_commit": "238d9d73725a60b38de36b305494a8464f73dbb6",
+  "backend": "sdpa",
+  "intrinsics_assumed": {
+    "fx": 525,
+    "fy": 525,
+    "cx": 320,
+    "cy": 240,
+    "note": "7-Scenes standard; model predicts own intrinsics, GT scoring pose-only"
+  },
+  "pred_intrinsic_mean": [
+    [
+      434.7048034667969,
+      0.0,
+      259.0
+    ],
+    [
+      0.0,
+      434.3050842285156,
+      196.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "inference_s": 30.16035294532776,
+  "latency_ms_per_frame": 150.8017647266388,
+  "peak_gpu_mem_gb": 15.703494144,
+  "gpu": "NVIDIA GH200 120GB",
+  "ate_rmse": 0.03475202299701651,
+  "sim3_scale": 2.92888153448809,
+  "scale_err": 1.9288815344880899,
+  "rpe_rot_deg_med": 1.359512119478497,
+  "rpe_dir_deg_med": 10.792262300219527,
+  "succ@1": 0.0008040201005025126,
+  "succ@3": 0.4177889447236181,
+  "succ@5": 0.8427135678391959,
+  "succ@10": 0.9695979899497488,
+  "succ@30": 0.9976884422110552
+}
