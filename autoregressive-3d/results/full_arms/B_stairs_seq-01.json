@@ -1,0 +1,59 @@
+{
+  "arm": "B",
+  "scene": "stairs",
+  "sequence": "seq-01",
+  "split": "test",
+  "stride": 5,
+  "cap": 200,
+  "frames": 100,
+  "frame_list_sha256": "b8705c30bf93992f527a03d5644595e57662a0baeeffe46504c56e4a8080376b",
+  "checkpoint": "robbyant/lingbot-map lingbot-map.pt",
+  "code_commit": "238d9d73725a60b38de36b305494a8464f73dbb6",
+  "backend": "windowed reconsolidation w64/s32, stitch.py Sim(3) predicted centres, no GT, not loop closure",
+  "inference_s": 11.923115968704224,
+  "latency_ms_per_frame": 119.23115968704224,
+  "peak_gpu_mem_gb": 13.45848832,
+  "gpu": "NVIDIA GH200 120GB",
+  "uncertainty_status": "ok: -mean(depth_conf) per frame",
+  "windows": [
+    {
+      "start": 0,
+      "frames": 64,
+      "overlap": 0,
+      "sim3_scale": 1.0
+    },
+    {
+      "start": 32,
+      "frames": 64,
+      "overlap": 32,
+      "sim3_scale": 1.0066549794882642
+    },
+    {
+      "start": 36,
+      "frames": 64,
+      "overlap": 60,
+      "sim3_scale": 0.9080392526367866
+    }
+  ],
+  "ate_rmse": 0.15657774627999002,
+  "sim3_scale": 2.213893418319253,
+  "scale_err": 1.2138934183192531,
+  "rpe_rot_deg_med": 1.4711077165276742,
+  "rpe_dir_deg_med": 21.334255818962177,
+  "succ@1": 0.0,
+  "succ@3": 0.024444444444444446,
+  "succ@5": 0.2957575757575758,
+  "succ@10": 0.8252525252525252,
+  "succ@30": 0.9727272727272728,
+  "uncertainty": {
+    "spearman": 0.4017281728172816,
+    "bin_mean_err": [
+      0.10918202853014333,
+      0.11639145113380331,
+      0.12428490275996303,
+      0.12435136539214539,
+      0.22299428999801862
+    ],
+    "n": 100
+  }
+}

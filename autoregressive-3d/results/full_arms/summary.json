@@ -1,0 +1,666 @@
+{
+  "n_result_files": 54,
+  "arms": {
+    "A": {
+      "ate_rmse": 0.062352462577065955,
+      "succ@10": 0.8626678051150414,
+      "latency_ms_per_frame": 99.70977461338043,
+      "peak_gpu_mem_gb": 15.651598409142858
+    },
+    "B": {
+      "ate_rmse": 0.08305005818596645,
+      "succ@10": 0.7327709507131618,
+      "latency_ms_per_frame": 120.3148004923548,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    "C": {
+      "ate_rmse": 0.09172251005276519,
+      "succ@10": 0.7993183558485066,
+      "latency_ms_per_frame": 15.611388776983533,
+      "peak_gpu_mem_gb": 11.592131583999999
+    }
+  },
+  "per_sequence": [
+    {
+      "arm": "A",
+      "scene": "chess",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.03706126607307016,
+      "succ@10": 0.97,
+      "latency_ms_per_frame": 152.59046077728271,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "chess",
+      "sequence": "seq-05",
+      "frames": 200,
+      "ate_rmse": 0.04447616441675365,
+      "succ@10": 0.9737688442211055,
+      "latency_ms_per_frame": 152.1786916255951,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "fire",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.03007827734786915,
+      "succ@10": 0.9802010050251256,
+      "latency_ms_per_frame": 94.44316267967224,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "fire",
+      "sequence": "seq-04",
+      "frames": 200,
+      "ate_rmse": 0.03172260075336601,
+      "succ@10": 0.9736180904522613,
+      "latency_ms_per_frame": 94.88952279090881,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "heads",
+      "sequence": "seq-01",
+      "frames": 200,
+      "ate_rmse": 0.024867082301929983,
+      "succ@10": 0.9577889447236181,
+      "latency_ms_per_frame": 91.94191217422485,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "office",
+      "sequence": "seq-02",
+      "frames": 200,
+      "ate_rmse": 0.10250465812914104,
+      "succ@10": 0.5506532663316583,
+      "latency_ms_per_frame": 94.29853677749634,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "office",
+      "sequence": "seq-06",
+      "frames": 200,
+      "ate_rmse": 0.10377979272866854,
+      "succ@10": 0.7639195979899498,
+      "latency_ms_per_frame": 94.06592011451721,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "office",
+      "sequence": "seq-07",
+      "frames": 200,
+      "ate_rmse": 0.14162928686185386,
+      "succ@10": 0.6599497487437186,
+      "latency_ms_per_frame": 94.32132124900818,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "office",
+      "sequence": "seq-09",
+      "frames": 200,
+      "ate_rmse": 0.10451970495938503,
+      "succ@10": 0.7080904522613065,
+      "latency_ms_per_frame": 91.95218324661255,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "pumpkin",
+      "sequence": "seq-01",
+      "frames": 200,
+      "ate_rmse": 0.134653642427047,
+      "succ@10": 0.69,
+      "latency_ms_per_frame": 94.9156928062439,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "pumpkin",
+      "sequence": "seq-07",
+      "frames": 200,
+      "ate_rmse": 0.06516629470699203,
+      "succ@10": 0.8355778894472362,
+      "latency_ms_per_frame": 91.88026666641235,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "redkitchen",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.03938858062476302,
+      "succ@10": 0.8146231155778895,
+      "latency_ms_per_frame": 94.55031394958496,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "redkitchen",
+      "sequence": "seq-04",
+      "frames": 200,
+      "ate_rmse": 0.04198415102713098,
+      "succ@10": 0.8648743718592965,
+      "latency_ms_per_frame": 92.70586967468262,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "redkitchen",
+      "sequence": "seq-06",
+      "frames": 200,
+      "ate_rmse": 0.07694607819068616,
+      "succ@10": 0.8858793969849246,
+      "latency_ms_per_frame": 94.96141910552979,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "redkitchen",
+      "sequence": "seq-12",
+      "frames": 200,
+      "ate_rmse": 0.08153827620551857,
+      "succ@10": 0.8847236180904523,
+      "latency_ms_per_frame": 91.91457986831665,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "redkitchen",
+      "sequence": "seq-14",
+      "frames": 200,
+      "ate_rmse": 0.06264572625477989,
+      "succ@10": 0.9168844221105528,
+      "latency_ms_per_frame": 94.30077195167542,
+      "peak_gpu_mem_gb": 15.703494144
+    },
+    {
+      "arm": "A",
+      "scene": "stairs",
+      "sequence": "seq-01",
+      "frames": 100,
+      "ate_rmse": 0.09621861922863265,
+      "succ@10": 0.8703030303030304,
+      "latency_ms_per_frame": 77.47293472290039,
+      "peak_gpu_mem_gb": 15.340224
+    },
+    {
+      "arm": "A",
+      "scene": "stairs",
+      "sequence": "seq-04",
+      "frames": 100,
+      "ate_rmse": 0.03660560026065703,
+      "succ@10": 0.7802020202020202,
+      "latency_ms_per_frame": 78.99012565612793,
+      "peak_gpu_mem_gb": 15.340224
+    },
+    {
+      "arm": "B",
+      "scene": "chess",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.0485207354274911,
+      "succ@10": 0.9618592964824121,
+      "latency_ms_per_frame": 116.56113862991333,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "chess",
+      "sequence": "seq-05",
+      "frames": 200,
+      "ate_rmse": 0.04664969267674187,
+      "succ@10": 0.9628643216080403,
+      "latency_ms_per_frame": 119.27633047103882,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "fire",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.032652998171320495,
+      "succ@10": 0.9801005025125629,
+      "latency_ms_per_frame": 119.75881934165955,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "fire",
+      "sequence": "seq-04",
+      "frames": 200,
+      "ate_rmse": 0.07158604211658678,
+      "succ@10": 0.6369346733668342,
+      "latency_ms_per_frame": 120.26989936828613,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "heads",
+      "sequence": "seq-01",
+      "frames": 200,
+      "ate_rmse": 0.03447430464213988,
+      "succ@10": 0.9450251256281407,
+      "latency_ms_per_frame": 116.65753602981567,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "office",
+      "sequence": "seq-02",
+      "frames": 200,
+      "ate_rmse": 0.17877115857183778,
+      "succ@10": 0.338391959798995,
+      "latency_ms_per_frame": 121.60713315010071,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "office",
+      "sequence": "seq-06",
+      "frames": 200,
+      "ate_rmse": 0.10395214546159944,
+      "succ@10": 0.7007035175879397,
+      "latency_ms_per_frame": 123.37289810180664,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "office",
+      "sequence": "seq-07",
+      "frames": 200,
+      "ate_rmse": 0.23073443257239618,
+      "succ@10": 0.17798994974874371,
+      "latency_ms_per_frame": 118.15256357192993,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "office",
+      "sequence": "seq-09",
+      "frames": 200,
+      "ate_rmse": 0.09880074497169965,
+      "succ@10": 0.6882914572864322,
+      "latency_ms_per_frame": 127.67873764038085,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "pumpkin",
+      "sequence": "seq-01",
+      "frames": 200,
+      "ate_rmse": 0.1364708360363416,
+      "succ@10": 0.338391959798995,
+      "latency_ms_per_frame": 120.7205605506897,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "pumpkin",
+      "sequence": "seq-07",
+      "frames": 200,
+      "ate_rmse": 0.08675344889492174,
+      "succ@10": 0.6535175879396985,
+      "latency_ms_per_frame": 122.87146925926208,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "redkitchen",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.05684091071401185,
+      "succ@10": 0.5189949748743719,
+      "latency_ms_per_frame": 122.02704787254333,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "redkitchen",
+      "sequence": "seq-04",
+      "frames": 200,
+      "ate_rmse": 0.05628087310530842,
+      "succ@10": 0.7814070351758794,
+      "latency_ms_per_frame": 122.60578513145447,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "redkitchen",
+      "sequence": "seq-06",
+      "frames": 200,
+      "ate_rmse": 0.15797048607588843,
+      "succ@10": 0.36824120603015076,
+      "latency_ms_per_frame": 122.40900039672852,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "redkitchen",
+      "sequence": "seq-12",
+      "frames": 200,
+      "ate_rmse": 0.08669182684960335,
+      "succ@10": 0.9215577889447236,
+      "latency_ms_per_frame": 119.8543655872345,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "redkitchen",
+      "sequence": "seq-14",
+      "frames": 200,
+      "ate_rmse": 0.060750880399652124,
+      "succ@10": 0.6485929648241207,
+      "latency_ms_per_frame": 120.75669050216675,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "stairs",
+      "sequence": "seq-01",
+      "frames": 100,
+      "ate_rmse": 0.15657774627999002,
+      "succ@10": 0.8252525252525252,
+      "latency_ms_per_frame": 119.23115968704224,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "B",
+      "scene": "stairs",
+      "sequence": "seq-04",
+      "frames": 100,
+      "ate_rmse": 0.04099747406930465,
+      "succ@10": 0.7616161616161616,
+      "latency_ms_per_frame": 123.93593549728394,
+      "peak_gpu_mem_gb": 13.45848832
+    },
+    {
+      "arm": "C",
+      "scene": "chess",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.04133152367791068,
+      "succ@10": 0.9689447236180905,
+      "latency_ms_per_frame": 21.10087752342224,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "chess",
+      "sequence": "seq-05",
+      "frames": 200,
+      "ate_rmse": 0.04085717025829257,
+      "succ@10": 0.9731658291457287,
+      "latency_ms_per_frame": 21.62015199661255,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "fire",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.047398979427013224,
+      "succ@10": 0.9430150753768844,
+      "latency_ms_per_frame": 15.550717115402222,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "fire",
+      "sequence": "seq-04",
+      "frames": 200,
+      "ate_rmse": 0.0260517096990308,
+      "succ@10": 0.9831155778894473,
+      "latency_ms_per_frame": 15.7856023311615,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "heads",
+      "sequence": "seq-01",
+      "frames": 200,
+      "ate_rmse": 0.02682919135375469,
+      "succ@10": 0.9655778894472362,
+      "latency_ms_per_frame": 14.816687107086182,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "office",
+      "sequence": "seq-02",
+      "frames": 200,
+      "ate_rmse": 0.11440510055515768,
+      "succ@10": 0.6835678391959799,
+      "latency_ms_per_frame": 15.694550275802612,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "office",
+      "sequence": "seq-06",
+      "frames": 200,
+      "ate_rmse": 0.17535809945066083,
+      "succ@10": 0.6742713567839196,
+      "latency_ms_per_frame": 14.698859453201294,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "office",
+      "sequence": "seq-07",
+      "frames": 200,
+      "ate_rmse": 0.179411130820365,
+      "succ@10": 0.581608040201005,
+      "latency_ms_per_frame": 14.410816431045532,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "office",
+      "sequence": "seq-09",
+      "frames": 200,
+      "ate_rmse": 0.20732546877532226,
+      "succ@10": 0.595678391959799,
+      "latency_ms_per_frame": 14.110958576202393,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "pumpkin",
+      "sequence": "seq-01",
+      "frames": 200,
+      "ate_rmse": 0.1573386227213442,
+      "succ@10": 0.6577386934673367,
+      "latency_ms_per_frame": 15.178931951522827,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "pumpkin",
+      "sequence": "seq-07",
+      "frames": 200,
+      "ate_rmse": 0.11083502660607296,
+      "succ@10": 0.702211055276382,
+      "latency_ms_per_frame": 14.195802211761475,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "redkitchen",
+      "sequence": "seq-03",
+      "frames": 200,
+      "ate_rmse": 0.04115632788402649,
+      "succ@10": 0.7622110552763819,
+      "latency_ms_per_frame": 14.396039247512817,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "redkitchen",
+      "sequence": "seq-04",
+      "frames": 200,
+      "ate_rmse": 0.07321844977876589,
+      "succ@10": 0.7274874371859297,
+      "latency_ms_per_frame": 14.221017360687256,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "redkitchen",
+      "sequence": "seq-06",
+      "frames": 200,
+      "ate_rmse": 0.09190390870200887,
+      "succ@10": 0.8333668341708542,
+      "latency_ms_per_frame": 15.067317485809326,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "redkitchen",
+      "sequence": "seq-12",
+      "frames": 200,
+      "ate_rmse": 0.09731789152054937,
+      "succ@10": 0.8363316582914573,
+      "latency_ms_per_frame": 15.298577547073364,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "redkitchen",
+      "sequence": "seq-14",
+      "frames": 200,
+      "ate_rmse": 0.07565156278859382,
+      "succ@10": 0.8646231155778894,
+      "latency_ms_per_frame": 14.420435428619385,
+      "peak_gpu_mem_gb": 12.36022272
+    },
+    {
+      "arm": "C",
+      "scene": "stairs",
+      "sequence": "seq-01",
+      "frames": 100,
+      "ate_rmse": 0.24190504870313706,
+      "succ@10": 0.6086868686868687,
+      "latency_ms_per_frame": 13.351974487304688,
+      "peak_gpu_mem_gb": 6.983584768
+    },
+    {
+      "arm": "C",
+      "scene": "stairs",
+      "sequence": "seq-04",
+      "frames": 100,
+      "ate_rmse": 0.07478952086807109,
+      "succ@10": 0.5452525252525252,
+      "latency_ms_per_frame": 13.323063850402832,
+      "peak_gpu_mem_gb": 6.983584768
+    }
+  ],
+  "verdicts": {
+    "arm_B_back_end": {
+      "macro_ate_A": 0.062352462577065955,
+      "macro_ate_B": 0.08305005818596645,
+      "relative_improvement": -0.3319451189809677,
+      "scenes_B_better": 0,
+      "n_scenes": 7,
+      "paired": {
+        "scenes": [
+          "chess",
+          "fire",
+          "heads",
+          "office",
+          "pumpkin",
+          "redkitchen",
+          "stairs"
+        ],
+        "per_scene_diff": {
+          "chess": 0.006816498807204578,
+          "fire": 0.021219081093336062,
+          "heads": 0.009607222340209897,
+          "office": 0.039956259724621135,
+          "pumpkin": 0.011702173898612153,
+          "redkitchen": 0.02320643296831712,
+          "stairs": 0.03237550043000249
+        },
+        "mean_diff": 0.02069759560890049,
+        "bootstrap_ci95": [
+          0.01261133689721303,
+          0.029191645444396022
+        ],
+        "n_scenes": 7
+      },
+      "material": false,
+      "rule": "material iff macro ATE >=10% lower than A and B better in >=5 of 7 scenes; else this windowed back-end dies (loop closure proper stays untested)"
+    },
+    "uncertainty": {
+      "per_sequence_spearman_arm_A": [
+        0.35747393684842127,
+        -0.01759093977349434,
+        0.313086327158179,
+        0.316183904597615,
+        0.39974349358733974,
+        0.01417385434635866,
+        0.3178804470111753,
+        0.5815225380634517,
+        0.07313132828320709,
+        0.362089552238806,
+        0.38031350783769596,
+        0.38730218255456395,
+        -0.07539338483462088,
+        0.3923093077326934,
+        0.4493332333308333,
+        0.14992574814370363,
+        0.502154215421542,
+        -0.0976177617761776
+      ],
+      "median": 0.3376771919297983,
+      "n_sequences": 18,
+      "verdict": "earns active-policy training",
+      "rule": "median per-sequence Spearman >=0.20 earns training; 0.10-0.20 weak; <0.10 kill"
+    },
+    "streaming_vs_offline": {
+      "macro_ate_A": 0.062352462577065955,
+      "macro_ate_C": 0.09172251005276519,
+      "macro_succ10_A": 0.8626678051150414,
+      "macro_succ10_C": 0.7993183558485066,
+      "macro_latency_ms_A": 99.70977461338043,
+      "macro_latency_ms_C": 15.611388776983533,
+      "macro_peak_mem_gb_A": 15.651598409142858,
+      "macro_peak_mem_gb_C": 11.592131583999999,
+      "paired_ate": {
+        "scenes": [
+          "chess",
+          "fire",
+          "heads",
+          "office",
+          "pumpkin",
+          "redkitchen",
+          "stairs"
+        ],
+        "per_scene_diff": {
+          "chess": 0.0003256317231897232,
+          "fire": 0.00582490551240443,
+          "heads": 0.001962109051824708,
+          "office": 0.05601658923061434,
+          "pumpkin": 0.034176856096689065,
+          "redkitchen": 0.015349065674213166,
+          "stairs": 0.09193517504095922
+        },
+        "mean_diff": 0.029370047475699237,
+        "bootstrap_ci95": [
+          0.008560901261905075,
+          0.054229472344391204
+        ],
+        "n_scenes": 7
+      },
+      "rule": "pivot dies only if C beats A on macro ATE by >=10% and succ@10 and A wins neither throughput nor peak memory; otherwise report the trade-off, including A's causality, which throughput does not capture",
+      "pivot_dies": false
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arm": "C",
+  "scene": "redkitchen",
+  "sequence": "seq-14",
+  "split": "test",
+  "stride": 5,
+  "cap": 200,
+  "frames": 200,
+  "frame_list_sha256": "479a9a8f9c8ed33e2014e632507b8d513a514963637b93193c94e7f5c85369e8",
+  "checkpoint": "depth-anything/DA3-BASE (Apache-2.0)",
+  "backend": "DA3-BASE offline joint all frames",
+  "inference_s": 2.884087085723877,
+  "latency_ms_per_frame": 14.420435428619385,
+  "peak_gpu_mem_gb": 12.36022272,
+  "gpu": "NVIDIA GH200 120GB",
+  "uncertainty_status": "ok: -mean(conf) per frame",
+  "ate_rmse": 0.07565156278859382,
+  "sim3_scale": 1.8680814274389002,
+  "scale_err": 0.8680814274389002,
+  "rpe_rot_deg_med": 1.5615284405640233,
+  "rpe_dir_deg_med": 13.835491023996703,
+  "succ@1": 0.0,
+  "succ@3": 0.1650251256281407,
+  "succ@5": 0.5128140703517587,
+  "succ@10": 0.8646231155778894,
+  "succ@30": 0.98321608040201,
+  "uncertainty": {
+    "spearman": 0.30635115877896957,
+    "bin_mean_err": [
+      0.055584789024922435,
+      0.06037379157239227,
+      0.0546547783024877,
+      0.07271184350145492,
+      0.09244403034661297
+    ],
+    "n": 200
+  }
+}

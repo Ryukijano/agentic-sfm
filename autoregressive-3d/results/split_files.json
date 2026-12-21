@@ -1,0 +1,132 @@
+{
+  "chess": {
+    "TestSplit": {
+      "sha256": "9e020cea4a6120181bd8d89e3d3ac6fdb928f226332340a87be998d764b4f401",
+      "sequences": [
+        "sequence3",
+        "sequence5"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "995e1b1a061737c86ad5c2f42e701fa68b8c47b043a23a3b74c5ec9178169719",
+      "sequences": [
+        "sequence1",
+        "sequence2",
+        "sequence4",
+        "sequence6"
+      ]
+    }
+  },
+  "fire": {
+    "TestSplit": {
+      "sha256": "4239ba5504ce9cb44885e391d4195f47a516b88bcd635b0985e92e6546a64ce5",
+      "sequences": [
+        "sequence3",
+        "sequence4"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "1be9fe4e308b7ad5cc301a7b41e1dbf2387759ffadbb805d4eee6e436a56c813",
+      "sequences": [
+        "sequence1",
+        "sequence2"
+      ]
+    }
+  },
+  "heads": {
+    "TestSplit": {
+      "sha256": "560c0cb033de91c5db0610160d5d7a3c11b741cad99d78c746343d98c5beb285",
+      "sequences": [
+        "sequence1"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "b362045dc0594584aeff6583e32999197df40b24ad02066f3190a78c397ac94b",
+      "sequences": [
+        "sequence2"
+      ]
+    }
+  },
+  "office": {
+    "TestSplit": {
+      "sha256": "f42d24a0c5638196f28ee5c63b31a4eaae8639d366020187ad0f29e1ccf70e4f",
+      "sequences": [
+        "sequence2",
+        "sequence6",
+        "sequence7",
+        "sequence9"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "dad5bb97377f27d2a061c5106a58384cb82cec5193347bba762ba99c5b396c4a",
+      "sequences": [
+        "sequence1",
+        "sequence3",
+        "sequence4",
+        "sequence5",
+        "sequence8",
+        "sequence10"
+      ]
+    }
+  },
+  "pumpkin": {
+    "TestSplit": {
+      "sha256": "401f574019f7db4c02904ae284ccd7408e35da9b7c2875719baafcb293ca0241",
+      "sequences": [
+        "sequence1",
+        "sequence7"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "861d6d5485ed20c924e6b69c8b53d1d04b3a4cbdd534ac6248bfc5a9ad7e527c",
+      "sequences": [
+        "sequence2",
+        "sequence3",
+        "sequence6",
+        "sequence8"
+      ]
+    }
+  },
+  "redkitchen": {
+    "TestSplit": {
+      "sha256": "c4e463f0fab71fb340c577d7edf1a221507b9ccfa23f068770d812a1e70da91b",
+      "sequences": [
+        "sequence3",
+        "sequence4",
+        "sequence6",
+        "sequence12",
+        "sequence14"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "fb6d74fb1fc761c4eb40b27fc4cdd7f17fb7275085336e7af2aafdeadab5819c",
+      "sequences": [
+        "sequence1",
+        "sequence2",
+        "sequence5",
+        "sequence7",
+        "sequence8",
+        "sequence11",
+        "sequence13"
+      ]
+    }
+  },
+  "stairs": {
+    "TestSplit": {
+      "sha256": "b8aae3d9d4d92d6b8ead614ddac1f57cc8e1564b93d7814e9650101dc147c458",
+      "sequences": [
+        "sequence1",
+        "sequence4"
+      ]
+    },
+    "TrainSplit": {
+      "sha256": "0a1f8d5fb94f285d6ba075e5212c19857371673b4e6f89ddd82846e91311fa8e",
+      "sequences": [
+        "sequence2",
+        "sequence3",
+        "sequence5",
+        "sequence6"
+      ]
+    }
+  }
+}

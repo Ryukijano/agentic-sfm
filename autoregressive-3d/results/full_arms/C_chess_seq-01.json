@@ -1,0 +1,38 @@
+{
+  "arm": "C",
+  "scene": "chess",
+  "sequence": "seq-01",
+  "split": "dev",
+  "stride": 5,
+  "cap": 200,
+  "frames": 200,
+  "frame_list_sha256": "3069f0376b3b7dafe0ebbcb2f0392ea5d404f2da5c9a48b8485b8abcd7668e33",
+  "checkpoint": "depth-anything/DA3-BASE (Apache-2.0)",
+  "backend": "DA3-BASE offline joint all frames",
+  "inference_s": 4.1934449672698975,
+  "latency_ms_per_frame": 20.967224836349487,
+  "peak_gpu_mem_gb": 12.36022272,
+  "gpu": "NVIDIA GH200 120GB",
+  "uncertainty_status": "ok: -mean(conf) per frame",
+  "ate_rmse": 0.037159703695582046,
+  "sim3_scale": 2.6386704712583686,
+  "scale_err": 1.6386704712583686,
+  "rpe_rot_deg_med": 1.3470680430244797,
+  "rpe_dir_deg_med": 13.444149322008492,
+  "succ@1": 0.0010552763819095478,
+  "succ@3": 0.4330653266331658,
+  "succ@5": 0.8414070351758794,
+  "succ@10": 0.9642211055276382,
+  "succ@30": 0.9956281407035176,
+  "uncertainty": {
+    "spearman": -0.2787354683867097,
+    "bin_mean_err": [
+      0.03949817748072941,
+      0.037208087342235054,
+      0.032359243770103775,
+      0.033784486668852504,
+      0.03155053245111634
+    ],
+    "n": 200
+  }
+}

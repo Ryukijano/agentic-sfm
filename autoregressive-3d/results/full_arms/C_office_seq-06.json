@@ -1,0 +1,38 @@
+{
+  "arm": "C",
+  "scene": "office",
+  "sequence": "seq-06",
+  "split": "test",
+  "stride": 5,
+  "cap": 200,
+  "frames": 200,
+  "frame_list_sha256": "ded9fe20d8d26add0504c4084aed808d749f8c756107f694ba7ad910b6663629",
+  "checkpoint": "depth-anything/DA3-BASE (Apache-2.0)",
+  "backend": "DA3-BASE offline joint all frames",
+  "inference_s": 2.939771890640259,
+  "latency_ms_per_frame": 14.698859453201294,
+  "peak_gpu_mem_gb": 12.36022272,
+  "gpu": "NVIDIA GH200 120GB",
+  "uncertainty_status": "ok: -mean(conf) per frame",
+  "ate_rmse": 0.17535809945066083,
+  "sim3_scale": 1.769580031789578,
+  "scale_err": 0.769580031789578,
+  "rpe_rot_deg_med": 1.5269223743413056,
+  "rpe_dir_deg_med": 17.037260533672566,
+  "succ@1": 0.0,
+  "succ@3": 0.08738693467336683,
+  "succ@5": 0.32542713567839193,
+  "succ@10": 0.6742713567839196,
+  "succ@30": 0.9515075376884422,
+  "uncertainty": {
+    "spearman": 0.344537613440336,
+    "bin_mean_err": [
+      0.09873499197828928,
+      0.09073167576461279,
+      0.12700917346468943,
+      0.1075807393994939,
+      0.2580236047697635
+    ],
+    "n": 200
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": "full-arms-protocol-freeze.md (21 Dec 2026), supersedes earlier all-sequences scope",
+  "note": "Old-scope jobs 9723626/9723627 cancelled while PENDING; zero test inference ran under old scope.",
+  "sequences": "official 7-Scenes TestSplit, 18 sequences, split files hashed in split_files.json; chess seq-01 dev only; train reserved",
+  "stride": 5,
+  "cap": 200,
+  "arms": {
+    "A": "LingBot-Map v1 causal streaming",
+    "B": "windowed reconsolidation w64/s32 stitch.py, not loop closure",
+    "C": "DA3-BASE Apache-2.0, dev-calibrated joint/w64/w32"
+  },
+  "aggregation": "macro over 7 scenes, scene bootstrap seed 0",
+  "kill_thresholds": {
+    "B": "macro ATE >=10% lower than A and better in >=5/7 scenes",
+    "uncertainty": "median per-test-seq Spearman A >=0.20 earns, 0.10-0.20 weak, <0.10 kill",
+    "pivot": "dies only if C macro ATE >=10% better, succ@10 better, A wins neither throughput nor memory"
+  },
+  "budget_node_hours_cap": 5
+}

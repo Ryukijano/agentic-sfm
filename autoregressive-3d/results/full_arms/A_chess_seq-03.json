@@ -1,0 +1,39 @@
+{
+  "arm": "A",
+  "scene": "chess",
+  "sequence": "seq-03",
+  "split": "test",
+  "stride": 5,
+  "cap": 200,
+  "frames": 200,
+  "frame_list_sha256": "2eca9a94641821d096d226b25a9d0c15cd2b0c0791b240c1c09c906aefd644da",
+  "checkpoint": "robbyant/lingbot-map lingbot-map.pt",
+  "code_commit": "238d9d73725a60b38de36b305494a8464f73dbb6",
+  "backend": "causal streaming, sdpa",
+  "inference_s": 30.518092155456543,
+  "latency_ms_per_frame": 152.59046077728271,
+  "peak_gpu_mem_gb": 15.703494144,
+  "gpu": "NVIDIA GH200 120GB",
+  "uncertainty_status": "ok: -mean(depth_conf) per frame",
+  "ate_rmse": 0.03706126607307016,
+  "sim3_scale": 2.2639224038443975,
+  "scale_err": 1.2639224038443975,
+  "rpe_rot_deg_med": 1.2264687571074406,
+  "rpe_dir_deg_med": 7.451046819552343,
+  "succ@1": 0.0023618090452261304,
+  "succ@3": 0.485678391959799,
+  "succ@5": 0.8408542713567839,
+  "succ@10": 0.97,
+  "succ@30": 0.9979899497487437,
+  "uncertainty": {
+    "spearman": 0.35747393684842127,
+    "bin_mean_err": [
+      0.027539198719303114,
+      0.02646581839357113,
+      0.031663694325410406,
+      0.04283275412889937,
+      0.039799405423329694
+    ],
+    "n": 200
+  }
+}

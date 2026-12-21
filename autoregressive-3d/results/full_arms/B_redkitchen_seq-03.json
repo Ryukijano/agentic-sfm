@@ -1,0 +1,77 @@
+{
+  "arm": "B",
+  "scene": "redkitchen",
+  "sequence": "seq-03",
+  "split": "test",
+  "stride": 5,
+  "cap": 200,
+  "frames": 200,
+  "frame_list_sha256": "41e72bcd933b0e3ecbe0718fd612b8546e99249dd6fe54cbeba0f06dea75bd99",
+  "checkpoint": "robbyant/lingbot-map lingbot-map.pt",
+  "code_commit": "238d9d73725a60b38de36b305494a8464f73dbb6",
+  "backend": "windowed reconsolidation w64/s32, stitch.py Sim(3) predicted centres, no GT, not loop closure",
+  "inference_s": 24.405409574508667,
+  "latency_ms_per_frame": 122.02704787254333,
+  "peak_gpu_mem_gb": 13.45848832,
+  "gpu": "NVIDIA GH200 120GB",
+  "uncertainty_status": "ok: -mean(depth_conf) per frame",
+  "windows": [
+    {
+      "start": 0,
+      "frames": 64,
+      "overlap": 0,
+      "sim3_scale": 1.0
+    },
+    {
+      "start": 32,
+      "frames": 64,
+      "overlap": 32,
+      "sim3_scale": 0.7222328854901989
+    },
+    {
+      "start": 64,
+      "frames": 64,
+      "overlap": 32,
+      "sim3_scale": 0.6123151148034509
+    },
+    {
+      "start": 96,
+      "frames": 64,
+      "overlap": 32,
+      "sim3_scale": 0.39994825005838325
+    },
+    {
+      "start": 128,
+      "frames": 64,
+      "overlap": 32,
+      "sim3_scale": 0.46562878468335755
+    },
+    {
+      "start": 136,
+      "frames": 64,
+      "overlap": 56,
+      "sim3_scale": 0.5755392269247608
+    }
+  ],
+  "ate_rmse": 0.05684091071401185,
+  "sim3_scale": 2.6386229910829435,
+  "scale_err": 1.6386229910829435,
+  "rpe_rot_deg_med": 1.528783691626274,
+  "rpe_dir_deg_med": 18.453380204756893,
+  "succ@1": 0.0,
+  "succ@3": 0.043065326633165826,
+  "succ@5": 0.13603015075376884,
+  "succ@10": 0.5189949748743719,
+  "succ@30": 0.9872361809045226,
+  "uncertainty": {
+    "spearman": 0.2658501462536564,
+    "bin_mean_err": [
+      0.04102166939535399,
+      0.03934347589599565,
+      0.038365446741703176,
+      0.08628704698987494,
+      0.05139248997821766
+    ],
+    "n": 200
+  }
+}

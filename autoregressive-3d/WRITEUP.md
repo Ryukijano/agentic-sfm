@@ -125,3 +125,29 @@ problems. No inflated claims, no hidden alignment steps, no
 cherry-picked scenes, no training on test scenes and reporting on
 them, numbers only from on-disk outputs, kill criteria written
 before runs and honoured after them.
+
+## Update 21 December 2026: full arms
+
+Run under a protocol frozen before any test result: official
+7-Scenes test split, 18 sequences, macro over 7 scenes, stride 5,
+cap 200 frames, chess seq-01 dev only. Arm B is windowed
+reconsolidation (overlapping 64-frame windows, step 32,
+Sim(3)-stitched on predicted centres, no GT), because no
+loop-closure implementation exists yet and LingBot v2
+reconsolidation is unreleased. Arm C is DA3-BASE offline
+(Apache 2.0). Full detail: `results/full_arms/SUMMARY.md`.
+
+| Metric | A streaming | B windowed | C DA3 offline |
+|---|---|---|---|
+| ATE RMSE m (Sim3) | 0.0624 | 0.0831 | 0.0917 |
+| Scale error | 1.017 | 1.006 | 0.772 |
+| succ@10 | 0.863 | 0.733 | 0.799 |
+| Latency ms/frame | 99.7 | 120.3 | 15.6 |
+| Calibration Spearman (macro) | 0.281 | 0.001 | 0.295 |
+
+Verdicts under the frozen thresholds: B dies (33% worse ATE than
+A, better in 0/7 scenes; real loop closure untested, not claimed).
+Uncertainty earns active-policy training (median per-sequence
+Spearman 0.338, above the 0.20 threshold). The streaming pivot
+survives as the most accurate arm; DA3 is about 6x faster and
+closer to metric scale. Metric scale head is Rung 1's first job.
