@@ -151,3 +151,22 @@ Uncertainty earns active-policy training (median per-sequence
 Spearman 0.338, above the 0.20 threshold). The streaming pivot
 survives as the most accurate arm; DA3 is about 6x faster and
 closer to metric scale. Metric scale head is Rung 1's first job.
+
+## Update 21 December 2026: scale works, uncertainty does not
+
+Three gated runs, each judged by pass marks written before results.
+
+1. Rung 1 (TartanAir V2, fake environments): the scale head cut
+   median scale error on unseen fake places from 3.637 to 0.276.
+   Uncertainty failed its bar (0.121 vs 0.30). Detail:
+   `results/rung1/SUMMARY.md`.
+2. New-signal uncertainty probe: warp consistency and cross-window
+   disagreement both failed leave-one-environment-out and validation
+   gates. Test untouched, uncertainty line stopped on synthetic
+   data. Detail: `results/uncertainty_probe/signals/gate_result.json`.
+3. Real-footage scale (ARKitScenes, cited, data not redistributed):
+   mixed real+fake training cut median distance error on 36 unseen
+   real rooms from 0.995 to 0.188 and chess dev from 0.991 to
+   0.092, but gave back fake-room skill (0.276 to 0.385, 39% worse
+   vs a 10% limit), so it failed overall under its pre-written
+   rules. Detail: `results/scale_real/SUMMARY.md`.

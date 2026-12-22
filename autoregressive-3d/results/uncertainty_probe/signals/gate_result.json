@@ -1,0 +1,330 @@
+{
+  "baseline_depth_conf": {
+    "loeo_macro_median": 0.17778369459236487,
+    "per_env": {
+      "ArchVizTinyHouseDay": 0.006979651364678102,
+      "AmericanDiner": 0.3167989199729994,
+      "Hospital": 0.0387684692117303,
+      "Office": 0.3399264981624541,
+      "OldTownSummer": 0.3685667141678543,
+      "ModularNeighborhood": 0.03001125028125703
+    },
+    "val": 0.2517205430135754,
+    "scope_baselines": {
+      "loeo": 0.178,
+      "val": 0.252
+    }
+  },
+  "configs": {
+    "sig:warp1_depth_med": {
+      "loeo_macro_median": 0.08757818945473639,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.014020735516235073,
+        "AmericanDiner": 0.06362709067726693,
+        "Hospital": 0.11152928823220583,
+        "Office": -0.05350033750843771,
+        "OldTownSummer": 0.22375759393984854,
+        "ModularNeighborhood": 0.19427360684017103
+      },
+      "val_countryhouse": 0.0978129453236331
+    },
+    "conf+warp1_depth_med": {
+      "loeo_macro_median": 0.11508362709067728,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.019302436693741043,
+        "AmericanDiner": 0.32926123153078835,
+        "Hospital": 0.11085577139428487,
+        "Office": 0.11931148278706968,
+        "OldTownSummer": 0.16105302632565816,
+        "ModularNeighborhood": 0.09252531313282833
+      },
+      "val_countryhouse": 0.23023550588764724
+    },
+    "sig:warp1_depth_p90": {
+      "loeo_macro_median": 0.04504612615315384,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.013593795727246123,
+        "AmericanDiner": 0.09539938498462462,
+        "Hospital": 0.026030150753768848,
+        "Office": -0.05157128928223206,
+        "OldTownSummer": 0.08867771694292358,
+        "ModularNeighborhood": 0.06406210155253883
+      },
+      "val_countryhouse": 0.04788119702992576
+    },
+    "conf+warp1_depth_p90": {
+      "loeo_macro_median": 0.09120175184830748,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.0637040362099278,
+        "AmericanDiner": 0.25253731343283586,
+        "Hospital": 0.06010800270006751,
+        "Office": 0.11869946748668717,
+        "OldTownSummer": 0.1960009000225006,
+        "ModularNeighborhood": -0.02273981849546239
+      },
+      "val_countryhouse": 0.1863226580664517
+    },
+    "sig:warp1_photo_med": {
+      "loeo_macro_median": -0.014388359708992727,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.0899715258004028,
+        "AmericanDiner": -0.04565514137853447,
+        "Hospital": 0.016878421960549016,
+        "Office": 0.03401185029625741,
+        "OldTownSummer": -0.4293332333308333,
+        "ModularNeighborhood": 0.07441161029025725
+      },
+      "val_countryhouse": -0.11900922523063077
+    },
+    "conf+warp1_photo_med": {
+      "loeo_macro_median": 0.03361767632341788,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.008966395922917663,
+        "AmericanDiner": 0.2665701642541064,
+        "Hospital": 0.12871296782419564,
+        "Office": 0.0582689567239181,
+        "OldTownSummer": -0.012670816770419265,
+        "ModularNeighborhood": -0.041651541288532226
+      },
+      "val_countryhouse": 0.014017850446261158
+    },
+    "sig:warp1_photo_p90": {
+      "loeo_macro_median": 0.009787385517633463,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.017489655575398347,
+        "AmericanDiner": 0.03706442661066527,
+        "Hospital": 0.08816095402385062,
+        "Office": -0.1020625515637891,
+        "OldTownSummer": -0.14319057976449412,
+        "ModularNeighborhood": 0.1863924098102453
+      },
+      "val_countryhouse": -0.017981699542488565
+    },
+    "conf+warp1_photo_p90": {
+      "loeo_macro_median": 0.13050213755343887,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.008707003191656584,
+        "AmericanDiner": 0.28088352208805223,
+        "Hospital": 0.10578789469736744,
+        "Office": 0.13938198454961376,
+        "OldTownSummer": 0.15127878196954928,
+        "ModularNeighborhood": 0.12162229055726395
+      },
+      "val_countryhouse": 0.12316807920198009
+    },
+    "sig:warp5_depth_med": {
+      "loeo_macro_median": 0.10123790594764871,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.10616341849648998,
+        "AmericanDiner": 0.06586064651616291,
+        "Hospital": 0.12962874071851796,
+        "Office": -0.08753618840471013,
+        "OldTownSummer": 0.09840696017400437,
+        "ModularNeighborhood": 0.10406885172129306
+      },
+      "val_countryhouse": 0.08321308032700818
+    },
+    "conf+warp5_depth_med": {
+      "loeo_macro_median": 0.09087602190054753,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.03480093267995861,
+        "AmericanDiner": 0.3457781444536114,
+        "Hospital": 0.09173554338858472,
+        "Office": 0.021038025950648766,
+        "OldTownSummer": 0.24359408985224631,
+        "ModularNeighborhood": 0.09001650041251033
+      },
+      "val_countryhouse": 0.21007875196879927
+    },
+    "sig:warp5_depth_p90": {
+      "loeo_macro_median": 0.08092514812870322,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.014765228125148364,
+        "AmericanDiner": 0.14414610365259134,
+        "Hospital": 0.08598364959123979,
+        "Office": -0.08325808145203631,
+        "OldTownSummer": 0.14065101627540688,
+        "ModularNeighborhood": 0.07586664666616666
+      },
+      "val_countryhouse": 0.0798188136521595
+    },
+    "conf+warp5_depth_p90": {
+      "loeo_macro_median": 0.06482599564989126,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.012310877528268831,
+        "AmericanDiner": 0.24305257631440788,
+        "Hospital": 0.048726468161704055,
+        "Office": 0.06938423460586515,
+        "OldTownSummer": 0.1385209630240756,
+        "ModularNeighborhood": 0.060267756693917374
+      },
+      "val_countryhouse": 0.16910447761194033
+    },
+    "sig:warp5_photo_med": {
+      "loeo_macro_median": -0.017670499714885997,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.017996065806431413,
+        "AmericanDiner": -0.08149853746343659,
+        "Hospital": 0.08470111752793823,
+        "Office": 0.10953873846846172,
+        "OldTownSummer": -0.2660376509412736,
+        "ModularNeighborhood": -0.017344933623340577
+      },
+      "val_countryhouse": -0.12218180454511364
+    },
+    "conf+warp5_photo_med": {
+      "loeo_macro_median": 0.060946148653716364,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.06122581482924295,
+        "AmericanDiner": 0.2706052651316283,
+        "Hospital": 0.07350558763969102,
+        "Office": 0.0483867096677417,
+        "OldTownSummer": 0.14207605190129755,
+        "ModularNeighborhood": -0.02192604815120379
+      },
+      "val_countryhouse": 0.04381834545863646
+    },
+    "sig:warp5_photo_p90": {
+      "loeo_macro_median": 0.017676066901672543,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.023886920632601623,
+        "AmericanDiner": 0.0673156828920723,
+        "Hospital": 0.15289507237680944,
+        "Office": -0.13368484212105305,
+        "OldTownSummer": 0.01934748368709218,
+        "ModularNeighborhood": 0.016004650116252905
+      },
+      "val_countryhouse": -0.05765230494398724
+    },
+    "conf+warp5_photo_p90": {
+      "loeo_macro_median": 0.11012825320633018,
+      "per_env": {
+        "ArchVizTinyHouseDay": -0.07051708874175489,
+        "AmericanDiner": 0.31814295357383937,
+        "Hospital": 0.07775144378609467,
+        "Office": 0.1425050626265657,
+        "OldTownSummer": 0.18861471536788424,
+        "ModularNeighborhood": 0.0561779044476112
+      },
+      "val_countryhouse": 0.12559588989724746
+    },
+    "sig:xwin_centre_dis": {
+      "loeo_macro_median": 0.21056353193448507,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.17536766988412053,
+        "AmericanDiner": 0.12476261906547666,
+        "Hospital": 0.28780244506112657,
+        "Office": 0.0037050926273156834,
+        "OldTownSummer": 0.3479921998049952,
+        "ModularNeighborhood": 0.24575939398484964
+      },
+      "val_countryhouse": 0.03923348083702093
+    },
+    "conf+xwin_centre_dis": {
+      "loeo_macro_median": 0.2055283882097053,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.1537259531911938,
+        "AmericanDiner": 0.19928298207455192,
+        "Hospital": 0.2161036525913148,
+        "Office": 0.21177379434485866,
+        "OldTownSummer": 0.3101297532438312,
+        "ModularNeighborhood": 0.13706892672316812
+      },
+      "val_countryhouse": 0.16393459836495913
+    },
+    "sig:xwin_depth_dis": {
+      "loeo_macro_median": 0.08354725089961051,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.05764801563706695,
+        "AmericanDiner": 0.20130053251331287,
+        "Hospital": 0.14262281557038928,
+        "Office": -0.04348008700217505,
+        "OldTownSummer": 0.03386784669616741,
+        "ModularNeighborhood": 0.10944648616215408
+      },
+      "val_countryhouse": 0.00959948998724968
+    },
+    "conf+xwin_depth_dis": {
+      "loeo_macro_median": 0.14376884422110553,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.02496174480222337,
+        "AmericanDiner": 0.206531163279082,
+        "Hospital": 0.15633390834770872,
+        "Office": 0.13120378009450237,
+        "OldTownSummer": 0.16459011475286886,
+        "ModularNeighborhood": 0.004856371409285232
+      },
+      "val_countryhouse": 0.1525478136953424
+    },
+    "rankmean_all": {
+      "loeo_macro_median": 0.09519653922720618,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.06655448248951322,
+        "AmericanDiner": 0.12383859596489914,
+        "Hospital": 0.15242931073276833,
+        "Office": -0.028530713267831704,
+        "OldTownSummer": -0.13102227555688895,
+        "ModularNeighborhood": 0.19116252906322662
+      },
+      "val_countryhouse": -0.016960924023100572
+    },
+    "ridge_all_a10": {
+      "loeo_macro_median": 0.0024799369984249524,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.08370409857913189,
+        "AmericanDiner": 0.173254331358284,
+        "Hospital": 0.043863346583664586,
+        "Office": -0.10320558013950351,
+        "OldTownSummer": -0.03890347258681468,
+        "ModularNeighborhood": -0.08364659116477913
+      },
+      "val_countryhouse": 0.22009975249381236
+    },
+    "ridge_all_a100": {
+      "loeo_macro_median": -0.008718217955448887,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.06994930203486352,
+        "AmericanDiner": 0.2306187654691368,
+        "Hospital": 0.06240756018900473,
+        "Office": -0.12053401335033377,
+        "OldTownSummer": -0.0798439960999025,
+        "ModularNeighborhood": -0.09909622740568516
+      },
+      "val_countryhouse": 0.19575039375984402
+    },
+    "ridge_all_a1000": {
+      "loeo_macro_median": 0.016244287349255006,
+      "per_env": {
+        "ArchVizTinyHouseDay": 0.06367585438050206,
+        "AmericanDiner": 0.19751143778594468,
+        "Hospital": 0.06682967074176854,
+        "Office": -0.16692417310432764,
+        "OldTownSummer": -0.03118727968199205,
+        "ModularNeighborhood": -0.0831410785269632
+      },
+      "val_countryhouse": 0.1316732918322958
+    }
+  },
+  "selected": "sig:xwin_centre_dis",
+  "gate": {
+    "loeo_threshold": 0.278,
+    "loeo_pass": false,
+    "val_threshold": 0.252,
+    "val_pass": false,
+    "overall_pass": false
+  },
+  "test_touched": false,
+  "signal_names": [
+    "warp1_depth_med",
+    "warp1_depth_p90",
+    "warp1_photo_med",
+    "warp1_photo_p90",
+    "warp5_depth_med",
+    "warp5_depth_p90",
+    "warp5_photo_med",
+    "warp5_photo_p90",
+    "xwin_centre_dis",
+    "xwin_depth_dis"
+  ],
+  "n_seqs": 44
+}

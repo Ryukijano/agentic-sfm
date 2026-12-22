@@ -1,0 +1,645 @@
+{
+  "rule": "sky Up, in threedod, one scan/visit smallest video_id, visits sorted numeric; train first72 Training, check next18, final_test first36 Validation; spanning visits excluded",
+  "excluded_spanning_visits": [
+    "381879"
+  ],
+  "citation": "ARKitScenes: Baruch et al., \"ARKitScenes - A Diverse Real-World Dataset For 3D Indoor Scene Understanding Using Mobile RGB-D Data\", NeurIPS 2021 Datasets and Benchmarks. Data used under Apple licence, non-commercial research, not redistributed.",
+  "splits": {
+    "train": [
+      {
+        "video_id": "40966448",
+        "visit_id": "379881",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41048113",
+        "visit_id": "381440",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41048093",
+        "visit_id": "381452",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41048240",
+        "visit_id": "381542",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41069077",
+        "visit_id": "381614",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41159458",
+        "visit_id": "381627",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41069142",
+        "visit_id": "381816",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41098103",
+        "visit_id": "381874",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41098190",
+        "visit_id": "382113",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41098182",
+        "visit_id": "382115",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41098171",
+        "visit_id": "382116",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41124824",
+        "visit_id": "382141",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41098000",
+        "visit_id": "382148",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41097991",
+        "visit_id": "382149",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126297",
+        "visit_id": "382313",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41159771",
+        "visit_id": "382318",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41125508",
+        "visit_id": "382437",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41125478",
+        "visit_id": "382438",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41159648",
+        "visit_id": "382440",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41125438",
+        "visit_id": "382441",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41125380",
+        "visit_id": "382448",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41125011",
+        "visit_id": "382458",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41159863",
+        "visit_id": "382620",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126461",
+        "visit_id": "382628",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126452",
+        "visit_id": "382630",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126700",
+        "visit_id": "382633",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126681",
+        "visit_id": "382638",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126644",
+        "visit_id": "382645",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126777",
+        "visit_id": "382830",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126754",
+        "visit_id": "382832",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126727",
+        "visit_id": "382840",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126856",
+        "visit_id": "382853",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126550",
+        "visit_id": "382962",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41159828",
+        "visit_id": "382967",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126585",
+        "visit_id": "382968",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126518",
+        "visit_id": "382971",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41159870",
+        "visit_id": "382975",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126510",
+        "visit_id": "382978",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41127000",
+        "visit_id": "383217",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41126979",
+        "visit_id": "383239",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41254940",
+        "visit_id": "383837",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41291639",
+        "visit_id": "402848",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41291626",
+        "visit_id": "402851",
+        "fold": "Training"
+      },
+      {
+        "video_id": "41418135",
+        "visit_id": "416418",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445147",
+        "visit_id": "420678",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444873",
+        "visit_id": "421002",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444866",
+        "visit_id": "421006",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444858",
+        "visit_id": "421009",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444791",
+        "visit_id": "421012",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444514",
+        "visit_id": "421061",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444574",
+        "visit_id": "421062",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444511",
+        "visit_id": "421063",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444503",
+        "visit_id": "421065",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444834",
+        "visit_id": "421251",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444821",
+        "visit_id": "421255",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444904",
+        "visit_id": "421256",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444891",
+        "visit_id": "421260",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42444883",
+        "visit_id": "421264",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445476",
+        "visit_id": "421379",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445444",
+        "visit_id": "421386",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445428",
+        "visit_id": "421391",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445745",
+        "visit_id": "421593",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445728",
+        "visit_id": "421616",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445051",
+        "visit_id": "421656",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445633",
+        "visit_id": "421657",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445002",
+        "visit_id": "421770",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445494",
+        "visit_id": "421853",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446080",
+        "visit_id": "421948",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446031",
+        "visit_id": "422006",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446017",
+        "visit_id": "422007",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445884",
+        "visit_id": "422009",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445999",
+        "visit_id": "422010",
+        "fold": "Training"
+      }
+    ],
+    "check": [
+      {
+        "video_id": "42445970",
+        "visit_id": "422011",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445954",
+        "visit_id": "422019",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445862",
+        "visit_id": "422023",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445841",
+        "visit_id": "422029",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445707",
+        "visit_id": "422134",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445680",
+        "visit_id": "422155",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445802",
+        "visit_id": "422182",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445105",
+        "visit_id": "422200",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42445718",
+        "visit_id": "422217",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446598",
+        "visit_id": "422323",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446576",
+        "visit_id": "422356",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42447307",
+        "visit_id": "422378",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42897595",
+        "visit_id": "422379",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42447275",
+        "visit_id": "422383",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446558",
+        "visit_id": "422399",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446495",
+        "visit_id": "422516",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446061",
+        "visit_id": "422521",
+        "fold": "Training"
+      },
+      {
+        "video_id": "42446445",
+        "visit_id": "422543",
+        "fold": "Training"
+      }
+    ],
+    "final_test": [
+      {
+        "video_id": "41069048",
+        "visit_id": "381644",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41069021",
+        "visit_id": "381658",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41159538",
+        "visit_id": "381868",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41159566",
+        "visit_id": "381872",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41159553",
+        "visit_id": "381888",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41125696",
+        "visit_id": "382321",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41254400",
+        "visit_id": "382854",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "41142278",
+        "visit_id": "384651",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42444953",
+        "visit_id": "421845",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42445984",
+        "visit_id": "422024",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42446540",
+        "visit_id": "422381",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42446533",
+        "visit_id": "422382",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42446527",
+        "visit_id": "422386",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42446517",
+        "visit_id": "422391",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897561",
+        "visit_id": "422785",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897552",
+        "visit_id": "422803",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897545",
+        "visit_id": "422813",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897541",
+        "visit_id": "422826",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897521",
+        "visit_id": "422829",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897501",
+        "visit_id": "422851",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42897688",
+        "visit_id": "423441",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42899617",
+        "visit_id": "435368",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "42899736",
+        "visit_id": "435728",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "44358582",
+        "visit_id": "460410",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "44358451",
+        "visit_id": "460417",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "44358442",
+        "visit_id": "460419",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "45260920",
+        "visit_id": "466183",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "45260898",
+        "visit_id": "466192",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "45261179",
+        "visit_id": "466802",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47333452",
+        "visit_id": "467172",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47333440",
+        "visit_id": "467176",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47333927",
+        "visit_id": "467305",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47333923",
+        "visit_id": "467306",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47333916",
+        "visit_id": "467311",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47334360",
+        "visit_id": "468141",
+        "fold": "Validation"
+      },
+      {
+        "video_id": "47331262",
+        "visit_id": "468267",
+        "fold": "Validation"
+      }
+    ]
+  }
+}

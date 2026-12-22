@@ -1,0 +1,1101 @@
+{
+  "dataset": "TartanAir V2",
+  "source": "huggingface.co/datasets/theairlabcmu/tartanair2",
+  "licence_scope_note": "scope recorded CC BY 4.0; HF cardData license field read at download time below; attribution to AirLab/CMU retained either way",
+  "hf_card_data": {
+    "license": "bsd-3-clause"
+  },
+  "difficulty": "Data_easy",
+  "camera": "lcam_front",
+  "modalities": [
+    "image",
+    "depth",
+    "pose (inside archives)"
+  ],
+  "intrinsics": {
+    "fx": 320,
+    "fy": 320,
+    "cx": 320,
+    "cy": 320,
+    "width": 640,
+    "height": 640
+  },
+  "pose_convention": "tx ty tz qx qy qz qw camera-to-world NED camera axes (x fwd,y right,z down); converted in tartan.py",
+  "depth": "float32 metric z-depth metres, RGBA uint8 PNG little-endian bytes; sky/invalid huge or NaN, valid mask 0.05<d<200",
+  "selection": "first N trajectories sorted per env (train 8,val 6,test 8), TartanAir frames stride 1 cap 200, declared before results",
+  "archives": [
+    {
+      "path": "ArchVizTinyHouseDay/Data_easy/image_lcam_front.zip",
+      "bytes": 517844269,
+      "sha256": "9bea5fca9d0cf50105c7d34583d4d5db06e3715ef708262b4dfad763d34b17da",
+      "lfs_sha256": "9bea5fca9d0cf50105c7d34583d4d5db06e3715ef708262b4dfad763d34b17da"
+    },
+    {
+      "path": "ArchVizTinyHouseDay/Data_easy/depth_lcam_front.zip",
+      "bytes": 186046186,
+      "sha256": "83e6e680297af35aa83d594ea3ed254bf71e9d9da7b26fee6d0ccb29f25ac104",
+      "lfs_sha256": "83e6e680297af35aa83d594ea3ed254bf71e9d9da7b26fee6d0ccb29f25ac104"
+    },
+    {
+      "path": "AmericanDiner/Data_easy/image_lcam_front.zip",
+      "bytes": 1348328407,
+      "sha256": "0ff4c9802a6d39253561d03cbd418f34266a1a333bd36b0c3c6344d2e52884fc",
+      "lfs_sha256": "0ff4c9802a6d39253561d03cbd418f34266a1a333bd36b0c3c6344d2e52884fc"
+    },
+    {
+      "path": "AmericanDiner/Data_easy/depth_lcam_front.zip",
+      "bytes": 366262537,
+      "sha256": "ac1b4d96d55f0c6c61d4d14128acfe23de25ae1c4060b3baf7ef0b7abaa19b77",
+      "lfs_sha256": "ac1b4d96d55f0c6c61d4d14128acfe23de25ae1c4060b3baf7ef0b7abaa19b77"
+    },
+    {
+      "path": "Hospital/Data_easy/image_lcam_front.zip",
+      "bytes": 11132351381,
+      "sha256": "eb045d26b3df99cbfc880bfaf221aeb92c99a57bb547f44f0c13aafbde7c633e",
+      "lfs_sha256": "eb045d26b3df99cbfc880bfaf221aeb92c99a57bb547f44f0c13aafbde7c633e"
+    },
+    {
+      "path": "Hospital/Data_easy/depth_lcam_front.zip",
+      "bytes": 3185973026,
+      "sha256": "b1f93b1b09c3404a767b19e771fd0f56b4793c04c52e383482ebdb2296ec2e7e",
+      "lfs_sha256": "b1f93b1b09c3404a767b19e771fd0f56b4793c04c52e383482ebdb2296ec2e7e"
+    },
+    {
+      "path": "Office/Data_easy/image_lcam_front.zip",
+      "bytes": 2764395089,
+      "sha256": "d781fb409160c63dc971f9d33009fa1e6e728d00b8943b8f6725e13d886c0d07",
+      "lfs_sha256": "d781fb409160c63dc971f9d33009fa1e6e728d00b8943b8f6725e13d886c0d07"
+    },
+    {
+      "path": "Office/Data_easy/depth_lcam_front.zip",
+      "bytes": 939556411,
+      "sha256": "5b8f39a480068ced5c2f743bcd70227264c404809938cf9ab4133cceb4c7dc22",
+      "lfs_sha256": "5b8f39a480068ced5c2f743bcd70227264c404809938cf9ab4133cceb4c7dc22"
+    },
+    {
+      "path": "OldTownSummer/Data_easy/image_lcam_front.zip",
+      "bytes": 1526408331,
+      "sha256": "757f2e157d9da6a2829e3a2e9d2fab46beddef3fd7e639e0b37fd013b662b242",
+      "lfs_sha256": "757f2e157d9da6a2829e3a2e9d2fab46beddef3fd7e639e0b37fd013b662b242"
+    },
+    {
+      "path": "OldTownSummer/Data_easy/depth_lcam_front.zip",
+      "bytes": 750437464,
+      "sha256": "0012fd5b999270c5c7448ac59dcc509238752ce780d8fd59f9935a3c3f589f72",
+      "lfs_sha256": "0012fd5b999270c5c7448ac59dcc509238752ce780d8fd59f9935a3c3f589f72"
+    },
+    {
+      "path": "ModularNeighborhood/Data_easy/image_lcam_front.zip",
+      "bytes": 20414716223,
+      "sha256": "9c82db0bee0f238b498be6bda5d58d2590b3f425cb385782d5a70c1d2cfa7fa6",
+      "lfs_sha256": "9c82db0bee0f238b498be6bda5d58d2590b3f425cb385782d5a70c1d2cfa7fa6"
+    },
+    {
+      "path": "ModularNeighborhood/Data_easy/depth_lcam_front.zip",
+      "bytes": 10888756962,
+      "sha256": "a002777ed68cab349c9292b94db3249fdbde38062f63616a9af924207b31ff04",
+      "lfs_sha256": "a002777ed68cab349c9292b94db3249fdbde38062f63616a9af924207b31ff04"
+    },
+    {
+      "path": "CountryHouse/Data_easy/image_lcam_front.zip",
+      "bytes": 1134659260,
+      "sha256": "28b88aa2a9e503c3ca5549a4875b92b1f75311802f142d00fad5ec7f41db44f9",
+      "lfs_sha256": "28b88aa2a9e503c3ca5549a4875b92b1f75311802f142d00fad5ec7f41db44f9"
+    },
+    {
+      "path": "CountryHouse/Data_easy/depth_lcam_front.zip",
+      "bytes": 360068455,
+      "sha256": "ddac3dc15b5b44a8f230f2a4a6a1b4cc09e5b8e370b12968a636aca15a501fdd",
+      "lfs_sha256": "ddac3dc15b5b44a8f230f2a4a6a1b4cc09e5b8e370b12968a636aca15a501fdd"
+    },
+    {
+      "path": "AbandonedSchool/Data_easy/image_lcam_front.zip",
+      "bytes": 9067368541,
+      "sha256": "a580ff9fb41caf3a9e404c1228cace1f861d71e1f6588d5057eb5c3873c56609",
+      "lfs_sha256": "a580ff9fb41caf3a9e404c1228cace1f861d71e1f6588d5057eb5c3873c56609"
+    },
+    {
+      "path": "AbandonedSchool/Data_easy/depth_lcam_front.zip",
+      "bytes": 2968310232,
+      "sha256": "9eb5429b6234b167c2955dcf881174c2752a6f7e253e537d38ec6412da3c88f1",
+      "lfs_sha256": "9eb5429b6234b167c2955dcf881174c2752a6f7e253e537d38ec6412da3c88f1"
+    },
+    {
+      "path": "HongKong/Data_easy/image_lcam_front.zip",
+      "bytes": 1570438431,
+      "sha256": "d881d2a62c97a89c0dcf8e0260230eb382b261ea40c19ebe943f99cd7eb776f8",
+      "lfs_sha256": "d881d2a62c97a89c0dcf8e0260230eb382b261ea40c19ebe943f99cd7eb776f8"
+    },
+    {
+      "path": "HongKong/Data_easy/depth_lcam_front.zip",
+      "bytes": 743165484,
+      "sha256": "4fad31f4b75f8ea46de1ad460146983039128020160bacdfb253fb7211ab9155",
+      "lfs_sha256": "4fad31f4b75f8ea46de1ad460146983039128020160bacdfb253fb7211ab9155"
+    }
+  ],
+  "archive_total_bytes": 69865086689,
+  "envs": {
+    "ArchVizTinyHouseDay": {
+      "env": "ArchVizTinyHouseDay",
+      "split": "train",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 116,
+          "archive_depth_frames": 116,
+          "extracted_frames": 116,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000115_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 120,
+          "archive_depth_frames": 120,
+          "extracted_frames": 120,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000119_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 134,
+          "archive_depth_frames": 134,
+          "extracted_frames": 134,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000133_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 152,
+          "archive_depth_frames": 152,
+          "extracted_frames": 152,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000151_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 135,
+          "archive_depth_frames": 135,
+          "extracted_frames": 135,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000134_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 118,
+          "archive_depth_frames": 118,
+          "extracted_frames": 118,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000117_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P006": {
+          "archive_image_frames": 91,
+          "archive_depth_frames": 91,
+          "extracted_frames": 91,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000090_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ArchVizTinyHouseDay/Data_easy/P006/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ArchVizTinyHouseDay/Data_easy/P006/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006"
+      ],
+      "archive_image_files": 880,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006"
+      ]
+    },
+    "AmericanDiner": {
+      "env": "AmericanDiner",
+      "split": "train",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 284,
+          "archive_depth_frames": 284,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AmericanDiner/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AmericanDiner/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 395,
+          "archive_depth_frames": 395,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AmericanDiner/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AmericanDiner/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 415,
+          "archive_depth_frames": 415,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AmericanDiner/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AmericanDiner/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 383,
+          "archive_depth_frames": 383,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AmericanDiner/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AmericanDiner/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 342,
+          "archive_depth_frames": 342,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AmericanDiner/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AmericanDiner/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P002",
+        "P003",
+        "P004",
+        "P005"
+      ],
+      "archive_image_files": 1829,
+      "chosen_trajectories": [
+        "P000",
+        "P002",
+        "P003",
+        "P004",
+        "P005"
+      ]
+    },
+    "Hospital": {
+      "env": "Hospital",
+      "split": "train",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 2236,
+          "archive_depth_frames": 2236,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 2374,
+          "archive_depth_frames": 2374,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 1807,
+          "archive_depth_frames": 1807,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 2731,
+          "archive_depth_frames": 2731,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 1578,
+          "archive_depth_frames": 1578,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 1472,
+          "archive_depth_frames": 1472,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P006": {
+          "archive_image_frames": 1508,
+          "archive_depth_frames": 1508,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P006/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P006/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P007": {
+          "archive_image_frames": 1835,
+          "archive_depth_frames": 1835,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Hospital/Data_easy/P007/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Hospital/Data_easy/P007/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010"
+      ],
+      "archive_image_files": 19972,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007"
+      ]
+    },
+    "Office": {
+      "env": "Office",
+      "split": "train",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 935,
+          "archive_depth_frames": 935,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 581,
+          "archive_depth_frames": 581,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 753,
+          "archive_depth_frames": 753,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 672,
+          "archive_depth_frames": 672,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 1220,
+          "archive_depth_frames": 1220,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 1116,
+          "archive_depth_frames": 1116,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P006": {
+          "archive_image_frames": 1058,
+          "archive_depth_frames": 1058,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "Office/Data_easy/P006/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "Office/Data_easy/P006/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006"
+      ],
+      "archive_image_files": 6349,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006"
+      ]
+    },
+    "OldTownSummer": {
+      "env": "OldTownSummer",
+      "split": "train",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 1247,
+          "archive_depth_frames": 1247,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "OldTownSummer/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "OldTownSummer/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 555,
+          "archive_depth_frames": 555,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "OldTownSummer/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "OldTownSummer/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 1221,
+          "archive_depth_frames": 1221,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "OldTownSummer/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "OldTownSummer/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002"
+      ],
+      "archive_image_files": 3029,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002"
+      ]
+    },
+    "ModularNeighborhood": {
+      "env": "ModularNeighborhood",
+      "split": "train",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 2794,
+          "archive_depth_frames": 2794,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 3493,
+          "archive_depth_frames": 3493,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 2581,
+          "archive_depth_frames": 2581,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 2690,
+          "archive_depth_frames": 2690,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 2202,
+          "archive_depth_frames": 2202,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 2747,
+          "archive_depth_frames": 2747,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P006": {
+          "archive_image_frames": 4020,
+          "archive_depth_frames": 4020,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P006/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P006/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P007": {
+          "archive_image_frames": 3491,
+          "archive_depth_frames": 3491,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "ModularNeighborhood/Data_easy/P007/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "ModularNeighborhood/Data_easy/P007/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010"
+      ],
+      "archive_image_files": 35880,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007"
+      ]
+    },
+    "CountryHouse": {
+      "env": "CountryHouse",
+      "split": "val",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 266,
+          "archive_depth_frames": 266,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "CountryHouse/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "CountryHouse/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 213,
+          "archive_depth_frames": 213,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "CountryHouse/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "CountryHouse/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 436,
+          "archive_depth_frames": 436,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "CountryHouse/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "CountryHouse/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 369,
+          "archive_depth_frames": 369,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "CountryHouse/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "CountryHouse/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 419,
+          "archive_depth_frames": 419,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "CountryHouse/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "CountryHouse/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 230,
+          "archive_depth_frames": 230,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "CountryHouse/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "CountryHouse/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005"
+      ],
+      "archive_image_files": 1945,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005"
+      ]
+    },
+    "AbandonedSchool": {
+      "env": "AbandonedSchool",
+      "split": "test",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 1360,
+          "archive_depth_frames": 1360,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 1351,
+          "archive_depth_frames": 1351,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 1562,
+          "archive_depth_frames": 1562,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 1710,
+          "archive_depth_frames": 1710,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 1190,
+          "archive_depth_frames": 1190,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P005": {
+          "archive_image_frames": 1308,
+          "archive_depth_frames": 1308,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P005/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P005/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P006": {
+          "archive_image_frames": 1911,
+          "archive_depth_frames": 1911,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P006/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P006/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P007": {
+          "archive_image_frames": 1769,
+          "archive_depth_frames": 1769,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "AbandonedSchool/Data_easy/P007/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "AbandonedSchool/Data_easy/P007/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009"
+      ],
+      "archive_image_files": 14114,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007"
+      ]
+    },
+    "HongKong": {
+      "env": "HongKong",
+      "split": "test",
+      "trajectories": {
+        "P000": {
+          "archive_image_frames": 681,
+          "archive_depth_frames": 681,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "HongKong/Data_easy/P000/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "HongKong/Data_easy/P000/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P001": {
+          "archive_image_frames": 841,
+          "archive_depth_frames": 841,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "HongKong/Data_easy/P001/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "HongKong/Data_easy/P001/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P002": {
+          "archive_image_frames": 680,
+          "archive_depth_frames": 680,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "HongKong/Data_easy/P002/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "HongKong/Data_easy/P002/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P003": {
+          "archive_image_frames": 449,
+          "archive_depth_frames": 449,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "HongKong/Data_easy/P003/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "HongKong/Data_easy/P003/depth_lcam_front/000000_lcam_front_depth.png"
+        },
+        "P004": {
+          "archive_image_frames": 676,
+          "archive_depth_frames": 676,
+          "extracted_frames": 200,
+          "first_frame": "000000_lcam_front.png",
+          "last_frame": "000199_lcam_front.png",
+          "pose_files": [
+            "pose_lcam_front.txt",
+            "pose_lcam_front.txt"
+          ],
+          "sample_image_path": "HongKong/Data_easy/P004/image_lcam_front/000000_lcam_front.png",
+          "sample_depth_path": "HongKong/Data_easy/P004/depth_lcam_front/000000_lcam_front_depth.png"
+        }
+      },
+      "archive_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004"
+      ],
+      "archive_image_files": 3337,
+      "chosen_trajectories": [
+        "P000",
+        "P001",
+        "P002",
+        "P003",
+        "P004"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4183 @@
+{
+  "dataset": "ARKitScenes raw, lowres_wide + lowres_depth + intrinsics + traj only",
+  "licence": "Apple ARKitScenes licence, non-commercial research use; data not redistributed, not on GitHub",
+  "citation": "ARKitScenes: Baruch et al., \"ARKitScenes - A Diverse Real-World Dataset For 3D Indoor Scene Understanding Using Mobile RGB-D Data\", NeurIPS 2021 Datasets and Benchmarks. Data used under Apple licence, non-commercial research, not redistributed.",
+  "selection_rule": "sky Up, in threedod, one scan/visit smallest video_id, visits sorted numeric; train first72 Training, check next18, final_test first36 Validation; spanning visits excluded",
+  "excluded_spanning_visits": [
+    "381879"
+  ],
+  "splits": {
+    "train": [
+      "40966448",
+      "41048113",
+      "41048093",
+      "41048240",
+      "41069077",
+      "41159458",
+      "41069142",
+      "41098103",
+      "41098190",
+      "41098182",
+      "41098171",
+      "41124824",
+      "41098000",
+      "41097991",
+      "41126297",
+      "41159771",
+      "41125508",
+      "41125478",
+      "41159648",
+      "41125438",
+      "41125380",
+      "41125011",
+      "41159863",
+      "41126461",
+      "41126452",
+      "41126700",
+      "41126681",
+      "41126644",
+      "41126777",
+      "41126754",
+      "41126727",
+      "41126856",
+      "41126550",
+      "41159828",
+      "41126585",
+      "41126518",
+      "41159870",
+      "41126510",
+      "41127000",
+      "41126979",
+      "41254940",
+      "41291639",
+      "41291626",
+      "41418135",
+      "42445147",
+      "42444873",
+      "42444866",
+      "42444858",
+      "42444791",
+      "42444514",
+      "42444574",
+      "42444511",
+      "42444503",
+      "42444834",
+      "42444821",
+      "42444904",
+      "42444891",
+      "42444883",
+      "42445476",
+      "42445444",
+      "42445428",
+      "42445745",
+      "42445728",
+      "42445051",
+      "42445633",
+      "42445002",
+      "42445494",
+      "42446080",
+      "42446031",
+      "42446017",
+      "42445884",
+      "42445999"
+    ],
+    "check": [
+      "42445970",
+      "42445954",
+      "42445862",
+      "42445841",
+      "42445707",
+      "42445680",
+      "42445802",
+      "42445105",
+      "42445718",
+      "42446598",
+      "42446576",
+      "42447307",
+      "42897595",
+      "42447275",
+      "42446558",
+      "42446495",
+      "42446061",
+      "42446445"
+    ],
+    "final_test": [
+      "41069048",
+      "41069021",
+      "41159538",
+      "41159566",
+      "41159553",
+      "41125696",
+      "41254400",
+      "41142278",
+      "42444953",
+      "42445984",
+      "42446540",
+      "42446533",
+      "42446527",
+      "42446517",
+      "42897561",
+      "42897552",
+      "42897545",
+      "42897541",
+      "42897521",
+      "42897501",
+      "42897688",
+      "42899617",
+      "42899736",
+      "44358582",
+      "44358451",
+      "44358442",
+      "45260920",
+      "45260898",
+      "45261179",
+      "47333452",
+      "47333440",
+      "47333927",
+      "47333923",
+      "47333916",
+      "47334360",
+      "47331262"
+    ]
+  },
+  "n_scans_downloaded": 126,
+  "total_download_bytes": 65684777007,
+  "total_download_GB": 65.684777007,
+  "cap_GB": 100,
+  "frames": "sparse uniform stride, cap 200/scan, nearest traj pose within 0.06s",
+  "pose_convention": "traj rows are world-to-camera extrinsic R,t (verified on train scan 40966448: ATE 1.67 wrong way vs 0.123 correct); c2w centre=-R^T t, rotation=R^T",
+  "records": [
+    {
+      "split": "check",
+      "video_id": "42445105",
+      "visit_id": "422200",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 269484818,
+          "sha256": "6ea79a9a6a8cc983acef4263ff28f39d264c46b9eea8081eda72b818313e911b",
+          "seconds": 10.46
+        },
+        "lowres_depth.zip": {
+          "bytes": 101932262,
+          "sha256": "dcf3a36992d5dac2148b2c20c9ac91bd9af21cd1f864644f3c76140029cbce4d",
+          "seconds": 5.56
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 804610,
+          "sha256": "40b21b23a05f528087d3476fddae7b517482fd8e6df405f3b42eb1b3d3aea7ba",
+          "seconds": 1.26
+        },
+        "lowres_wide.traj": {
+          "bytes": 65377,
+          "sha256": "3ce9bda1dbea8a1d131342fd691292b35453ad08ac02ba4d541f44a13bb4abe6",
+          "seconds": 0.7
+        }
+      },
+      "download_bytes": 372287067,
+      "frames_total": 3973,
+      "stride": 20,
+      "frames_kept": 199
+    },
+    {
+      "split": "check",
+      "video_id": "42445680",
+      "visit_id": "422155",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 965836023,
+          "sha256": "b0908b422239010ed332a9b49196781ec83adf8b8a3ab565cf0fe7c126fc51f1",
+          "seconds": 37.81
+        },
+        "lowres_depth.zip": {
+          "bytes": 358416715,
+          "sha256": "a97fcb776f1712ef13239883134cf7f486898de8f718cc473acadc372a865808",
+          "seconds": 15.3
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2304400,
+          "sha256": "4048a1402443cf663a1f930d497cd83d477fa9cd4162316a9b59f215ae66ad48",
+          "seconds": 0.57
+        },
+        "lowres_wide.traj": {
+          "bytes": 185073,
+          "sha256": "428a4b6a8e6e4b2131ff60edba115ab1baf5460e3432e917ecd70b724835cda0",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 1326742211,
+      "frames_total": 11268,
+      "stride": 57,
+      "frames_kept": 198
+    },
+    {
+      "split": "check",
+      "video_id": "42445707",
+      "visit_id": "422134",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 336055603,
+          "sha256": "6fbab3d22fafe38790cc2f6b04787ba9ac3035d497ec23f14aaddb3be9a4b1b7",
+          "seconds": 18.08
+        },
+        "lowres_depth.zip": {
+          "bytes": 143053943,
+          "sha256": "a594d572032fa20bc34a78916da16641fa0b9208de285b1c501776a922b34dd9",
+          "seconds": 5.6
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1066902,
+          "sha256": "64654e642209832ad83fd30f4b1727cddfd6efd1fb1b0b81146dcd1b1a137bcc",
+          "seconds": 0.99
+        },
+        "lowres_wide.traj": {
+          "bytes": 85947,
+          "sha256": "a58c1ec9afdaf502ca9f7cc8717af85921238fef41241793d21793461e7dce0a",
+          "seconds": 0.9
+        }
+      },
+      "download_bytes": 480262395,
+      "frames_total": 5214,
+      "stride": 27,
+      "frames_kept": 194
+    },
+    {
+      "split": "check",
+      "video_id": "42445718",
+      "visit_id": "422217",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 269633887,
+          "sha256": "4e08a90ab3caad7f3e0c909f709a82a6a8b449075648a885d847175c6326d2c8",
+          "seconds": 5.41
+        },
+        "lowres_depth.zip": {
+          "bytes": 90823382,
+          "sha256": "2a9005775bdfe091a66975e71fdd462a71f6b1625f99282d8b7a1d5297f32279",
+          "seconds": 1.74
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 730871,
+          "sha256": "2cdd29cf9f280ed504b727ccaf6d462b128d9b088fcaac56d0dba692d4b7cfb6",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 59027,
+          "sha256": "57aa4e475336be1c28a7af033f7ad6f6969c3a40ca7044d5f0c899fc9a56d317",
+          "seconds": 0.34
+        }
+      },
+      "download_bytes": 361247167,
+      "frames_total": 3575,
+      "stride": 18,
+      "frames_kept": 199
+    },
+    {
+      "split": "check",
+      "video_id": "42445802",
+      "visit_id": "422182",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 246485792,
+          "sha256": "7976f2dcfcd34be8e842055ec6c9223444ad805ae2e7cff8b6fc31afbc739ccb",
+          "seconds": 10.8
+        },
+        "lowres_depth.zip": {
+          "bytes": 78830331,
+          "sha256": "fed52a220c64865826cf8ac2b48b32d3dbc3d9f2ada0cc874aefdc73c6da32cd",
+          "seconds": 4.4
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 714451,
+          "sha256": "0e81c4864d4ee9ae797abdcfc39f2de8413b19a76944cce5d3ae73669ee6ef27",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 57308,
+          "sha256": "f994202c7d8f0b6a597245c395cc7100c16b9d45df47cc5da7cd1fe4a722dd6c",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 326087882,
+      "frames_total": 3494,
+      "stride": 18,
+      "frames_kept": 195
+    },
+    {
+      "split": "check",
+      "video_id": "42445841",
+      "visit_id": "422029",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 299249350,
+          "sha256": "899b9fe401ae9823a86875a97ac983e955d1ec24d5309daea1241c8c0148ecf2",
+          "seconds": 13.97
+        },
+        "lowres_depth.zip": {
+          "bytes": 113037289,
+          "sha256": "aa99542a2f53fb09ae1eca14191019d0c65a189fe4da064db5161bc7db3f5d7d",
+          "seconds": 3.4
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 885977,
+          "sha256": "4761201ed4da8007d095a73c893dd5a8038b5f8ef33a6f1da0a287ff2165c612",
+          "seconds": 1.29
+        },
+        "lowres_wide.traj": {
+          "bytes": 70671,
+          "sha256": "70ac3531d82492c97e46ba95dfafe1a5591840253a612adc25d3969941a97c27",
+          "seconds": 0.5
+        }
+      },
+      "download_bytes": 413243287,
+      "frames_total": 4334,
+      "stride": 22,
+      "frames_kept": 197
+    },
+    {
+      "split": "check",
+      "video_id": "42445862",
+      "visit_id": "422023",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 317709268,
+          "sha256": "15feae07cd14a3232d23f7db5a1dcf72fe263bb9f36a4dc63d86eddc033986cb",
+          "seconds": 15.29
+        },
+        "lowres_depth.zip": {
+          "bytes": 107502647,
+          "sha256": "9f81dd87db9d190a20940a9e3b3cbd833364d9cd0b85577d04729b3f079596e2",
+          "seconds": 2.63
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 919479,
+          "sha256": "138442d5054f658d5145543bb680aecd725f7a562aee2cbc4110b4bebbb84d27",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 74195,
+          "sha256": "8c108f5ac6d7cbed2d8d11b77ca08352229719d24cc05ad11c22b43fe3e81876",
+          "seconds": 0.83
+        }
+      },
+      "download_bytes": 426205589,
+      "frames_total": 4500,
+      "stride": 23,
+      "frames_kept": 196
+    },
+    {
+      "split": "check",
+      "video_id": "42445954",
+      "visit_id": "422019",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 322998246,
+          "sha256": "5b7d81880ea06d452342ad05aa731a87ed12c1eb8def338b7697e5d152fd21c8",
+          "seconds": 16.41
+        },
+        "lowres_depth.zip": {
+          "bytes": 133727738,
+          "sha256": "e5e8eaaa0c44c2a1574c248e51ef1908677daa74beb6eff0f17a068227100558",
+          "seconds": 4.48
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 834593,
+          "sha256": "163fda942de2cd5f31d6c05733043362abcb4e2b8b43d7272037103705ac11ed",
+          "seconds": 1.38
+        },
+        "lowres_wide.traj": {
+          "bytes": 66197,
+          "sha256": "81d2402c6af1f4ae34b37e4a3a82fe16a9887f37b93ebde34128ebf80e28726d",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 457626774,
+      "frames_total": 4047,
+      "stride": 21,
+      "frames_kept": 193
+    },
+    {
+      "split": "check",
+      "video_id": "42445970",
+      "visit_id": "422011",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 394099297,
+          "sha256": "60a912dfc9ca9899445dccad22daf0368f5f4ccd310cd7eeb8aa230a5f881edd",
+          "seconds": 21.2
+        },
+        "lowres_depth.zip": {
+          "bytes": 157632562,
+          "sha256": "30cb76b8e972268c277cc8a0f321b651ae9a3a932144623a4bdf4a591459fc16",
+          "seconds": 4.31
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1018433,
+          "sha256": "4c352d39c08c83569a3179b3373b2401447e048dba0f9235cc6716e8c2cca9d1",
+          "seconds": 1.3
+        },
+        "lowres_wide.traj": {
+          "bytes": 80978,
+          "sha256": "4cfd9ab51bc662e39e106b1827fddfdba25848e56df07f9a9567c33e206013e8",
+          "seconds": 0.77
+        }
+      },
+      "download_bytes": 552831270,
+      "frames_total": 4931,
+      "stride": 25,
+      "frames_kept": 198
+    },
+    {
+      "split": "check",
+      "video_id": "42446061",
+      "visit_id": "422521",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 248432019,
+          "sha256": "593c225361eabf4d8e1079852eae94dc78beb35fcdcd9482ec333575e211a4bc",
+          "seconds": 9.49
+        },
+        "lowres_depth.zip": {
+          "bytes": 103615269,
+          "sha256": "08bada9b7dfa834b31b1f887704d4d74ebca0735426318a38f09f1aa857cf7ab",
+          "seconds": 2.79
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 757884,
+          "sha256": "3c42ef99883262ef01975e9b2a7d88557aa331b1842afcf4555b76bb8a713671",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 61706,
+          "sha256": "62edd7f8116ecb88099ad6ff361c1979e1f5fe6291c97a93ab3e07b1d0d87699",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 352866878,
+      "frames_total": 3706,
+      "stride": 19,
+      "frames_kept": 196
+    },
+    {
+      "split": "check",
+      "video_id": "42446445",
+      "visit_id": "422543",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 921026378,
+          "sha256": "e6833a6134e348aedac1c8c207d8ef6eb93ce1be12fc40b097b6bf9e8f095b25",
+          "seconds": 45.36
+        },
+        "lowres_depth.zip": {
+          "bytes": 345426749,
+          "sha256": "30296cd47e58158a6b30086fe036f2a351339de401afca9e6a8b8bafa6155fd2",
+          "seconds": 54.91
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2301588,
+          "sha256": "5b68812efabf196b09b2485160f9380647df6faba6761bed64e20152b237b505",
+          "seconds": 0.58
+        },
+        "lowres_wide.traj": {
+          "bytes": 185444,
+          "sha256": "80f9a89e9b6f6e04c0a47124c55853ffa36c1bba905b41c616ca57b47f33c0e7",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 1268940159,
+      "frames_total": 11148,
+      "stride": 56,
+      "frames_kept": 200
+    },
+    {
+      "split": "check",
+      "video_id": "42446495",
+      "visit_id": "422516",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 827370701,
+          "sha256": "de13f1405edbfe51fa3c64403137b677fdab4949c3c03cc50af9c8a168dc3cc3",
+          "seconds": 89.9
+        },
+        "lowres_depth.zip": {
+          "bytes": 284641269,
+          "sha256": "ccd432c2660740ee486696ec1e89aa6d3d3860d2edb5975d140c00baf7a9a5dd",
+          "seconds": 15.1
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2323036,
+          "sha256": "e7477bd6a3a6e2c6332e7ab3bb5ac66331ea3af0d53d615f8a6ae58aec59bf7f",
+          "seconds": 1.46
+        },
+        "lowres_wide.traj": {
+          "bytes": 187818,
+          "sha256": "1bf10bae5aa6d6deb16721ac7e9219ec8456a6af81aa61ee89047978c3c58e38",
+          "seconds": 0.5
+        }
+      },
+      "download_bytes": 1114522824,
+      "frames_total": 11258,
+      "stride": 57,
+      "frames_kept": 198
+    },
+    {
+      "split": "check",
+      "video_id": "42446558",
+      "visit_id": "422399",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 469096004,
+          "sha256": "8b1ab85622f0661a8cdc4691b239c2e1f62795e3e9d2006a7bacf863c47ed208",
+          "seconds": 24.2
+        },
+        "lowres_depth.zip": {
+          "bytes": 211646410,
+          "sha256": "8cb6f12a0a808d10e0627c53c570949b75642997652fdddcb0490b0a979744b2",
+          "seconds": 7.3
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1344546,
+          "sha256": "57233e8043c2986bf75e0e3fbf21982844658b0b9fc64c96ea69b08f0dff9b73",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 107353,
+          "sha256": "a6f998df5056a0cf9b3acacc75e61777acc6025a32ba411e3d62b8e7138b16b8",
+          "seconds": 0.82
+        }
+      },
+      "download_bytes": 682194313,
+      "frames_total": 6575,
+      "stride": 33,
+      "frames_kept": 200
+    },
+    {
+      "split": "check",
+      "video_id": "42446576",
+      "visit_id": "422356",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 301769146,
+          "sha256": "1a933a7aa608130c6de6e71e5683926a30ffb785299f15cde815a906ba7471e9",
+          "seconds": 13.86
+        },
+        "lowres_depth.zip": {
+          "bytes": 120558581,
+          "sha256": "57533e3bc4dda18acb60a54b3582a2fe9646721410ab22b8bb65f54c59c61590",
+          "seconds": 6.07
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 802981,
+          "sha256": "667a5eb6e78a7ae7cb6b55e35228373a81e9da19355c7bdde51ba697f51b0081",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 65122,
+          "sha256": "ff6330e48eb79405dabbf165543819bf42452e986410d513df1b614c38081950",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 423195830,
+      "frames_total": 3888,
+      "stride": 20,
+      "frames_kept": 195
+    },
+    {
+      "split": "check",
+      "video_id": "42446598",
+      "visit_id": "422323",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 302492650,
+          "sha256": "8afb0a9e8a1c8e14208d1978bfc03abc8dcb0618d90f8e79ae4777410e3cd6d4",
+          "seconds": 13.69
+        },
+        "lowres_depth.zip": {
+          "bytes": 114188162,
+          "sha256": "debced249fa16e1b0d898113318a9a3b53991738bc72cad61b3a17e438a47b87",
+          "seconds": 5.79
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 836788,
+          "sha256": "7d9a1167ebcdaf3da4ba5898e54bd5fca158775a1b6b519d2fe77dd79653f2e0",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 67657,
+          "sha256": "b2d96cf773a6ed40fa31ded183ceafb0466d69e3ee318cb3004836a2aabafc33",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 417585257,
+      "frames_total": 4054,
+      "stride": 21,
+      "frames_kept": 194
+    },
+    {
+      "split": "check",
+      "video_id": "42447275",
+      "visit_id": "422383",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 550130568,
+          "sha256": "6ce841f2afa8036d6ab34f9dcc0c2688f92bcc9fe003a62757fdf7a292ebc026",
+          "seconds": 76.08
+        },
+        "lowres_depth.zip": {
+          "bytes": 188152295,
+          "sha256": "2e475ba749d39228a95a324b4022f55b284b9e676910d6d144717ceac4155981",
+          "seconds": 6.31
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1439865,
+          "sha256": "60fc7fefe0058247da5c61a37ad3a18ffb01631872396524f963e60277bc7a2f",
+          "seconds": 1.41
+        },
+        "lowres_wide.traj": {
+          "bytes": 116253,
+          "sha256": "6c53d7febeb22cc0910260fc31498a64c3a9907acc72e2b13ca04740c799692c",
+          "seconds": 0.87
+        }
+      },
+      "download_bytes": 739838981,
+      "frames_total": 6970,
+      "stride": 35,
+      "frames_kept": 200
+    },
+    {
+      "split": "check",
+      "video_id": "42447307",
+      "visit_id": "422378",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 1042720429,
+          "sha256": "fd6d54c96ea88ee4125acce2f54b397f91442b26871420c2aacc255103a3af0a",
+          "seconds": 13.98
+        },
+        "lowres_depth.zip": {
+          "bytes": 357066583,
+          "sha256": "58ada1258fb04ef78987cfb69ffec4cfc3c3b6f69c2919d9d0e4a401d639afdd",
+          "seconds": 4.53
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2778755,
+          "sha256": "bab24159260ed0fd7b50f46f6dd9f41ed74a56d7a3d2eb692b8c5532073e084b",
+          "seconds": 0.51
+        },
+        "lowres_wide.traj": {
+          "bytes": 224152,
+          "sha256": "0d33ccdf5a5f3f07b918f512b28d184af7cdd7a2157168a41d3f63f521204a83",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 1402789919,
+      "frames_total": 13454,
+      "stride": 68,
+      "frames_kept": 198
+    },
+    {
+      "split": "check",
+      "video_id": "42897595",
+      "visit_id": "422379",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 480586300,
+          "sha256": "c4d7f5e04a5af57101a14080ca3817a404ef9cf67f320e441338ab3bca9aa774",
+          "seconds": 54.89
+        },
+        "lowres_depth.zip": {
+          "bytes": 208023933,
+          "sha256": "fd680b91230b808c713f7146370188e057e608abbf53c6106162a26897b7621a",
+          "seconds": 12.79
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1256791,
+          "sha256": "9ab8c9f5be506c20b8fbb963a2f9606a6a0591df9efabb46279b5903dff82b4a",
+          "seconds": 0.59
+        },
+        "lowres_wide.traj": {
+          "bytes": 102225,
+          "sha256": "ba33f9a34a96218ebdd570827acecedaaba596db88206acc9984300055afb34d",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 689969249,
+      "frames_total": 6091,
+      "stride": 31,
+      "frames_kept": 197
+    },
+    {
+      "split": "final_test",
+      "video_id": "41069021",
+      "visit_id": "381658",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 805518349,
+          "sha256": "bb976eb62a47dda61135ba85c98a114bc3726eeffcf1f99bdef3ecf4316cbadf",
+          "seconds": 32.01
+        },
+        "lowres_depth.zip": {
+          "bytes": 310257862,
+          "sha256": "4c30ca2e96f97f7403a11bcf15fcb1f6aef0da8094651b33e9743bbe80c00e0c",
+          "seconds": 5.76
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2268125,
+          "sha256": "64c5d99138db6320b5cdd253eec0d9f45b193e271693e29b26176f8e534b7fee",
+          "seconds": 0.62
+        },
+        "lowres_wide.traj": {
+          "bytes": 182419,
+          "sha256": "96934154a6c466691d11ea6eff21adb7c3ac29410c5a43dbc5be0f1c41a10f4c",
+          "seconds": 0.57
+        }
+      },
+      "download_bytes": 1118226755,
+      "frames_total": 11313,
+      "stride": 57,
+      "frames_kept": 199
+    },
+    {
+      "split": "final_test",
+      "video_id": "41069048",
+      "visit_id": "381644",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 135977752,
+          "sha256": "25fcd306ff326198780b7cc5c4be5f3be7775307e9825fc46fa53bfe19d5eff1",
+          "seconds": 7.3
+        },
+        "lowres_depth.zip": {
+          "bytes": 51699223,
+          "sha256": "1520a86e9aa9b51d97b8cfbeda4bd1b3a5c38e5a74c82d1f566b261a9e5438c3",
+          "seconds": 3.46
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 407891,
+          "sha256": "a118b447538028c5909932afd6489fbbe705dee30ba7df02fcbed0cb01f44cfe",
+          "seconds": 1.13
+        },
+        "lowres_wide.traj": {
+          "bytes": 33020,
+          "sha256": "6318db41362db6754077382abb40b0761ec2b63f7c974bf73a9eb63f16d095af",
+          "seconds": 0.64
+        }
+      },
+      "download_bytes": 188117886,
+      "frames_total": 2013,
+      "stride": 11,
+      "frames_kept": 183
+    },
+    {
+      "split": "final_test",
+      "video_id": "41125696",
+      "visit_id": "382321",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 417549777,
+          "sha256": "acb7258777251aabc05756fe0b425684b547f8fbe4e1876fdd5673fb622a97ba",
+          "seconds": 18.5
+        },
+        "lowres_depth.zip": {
+          "bytes": 210324605,
+          "sha256": "872111c685b4886f4e6e6fcf6485e2083cc6704af8221fa9fbca447f7baf5169",
+          "seconds": 11.36
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1479951,
+          "sha256": "d534ba1a5dc6096bac05508d5ca789622dd4ca24bd6d6097824a3aaf314fb3c5",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 119872,
+          "sha256": "bf581176e07d554c61f1190c1cf5278efdda4f9c9f2182bea1ca82ec69caaf8d",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 629474205,
+      "frames_total": 7308,
+      "stride": 37,
+      "frames_kept": 198
+    },
+    {
+      "split": "final_test",
+      "video_id": "41142278",
+      "visit_id": "384651",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 286661204,
+          "sha256": "b75faae9edbcebd6ca4d7339f7eb9632bda0c612f367db6b8c9882de7256af62",
+          "seconds": 12.32
+        },
+        "lowres_depth.zip": {
+          "bytes": 100351956,
+          "sha256": "4618a03107004bdf23373a6a1f2100e4a50ca00b8da2aadcae680dac9d5c8adb",
+          "seconds": 1.81
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 849350,
+          "sha256": "baa4f676bb50aeb6e4cc687618a089f8daeb8a2a6b3907c8f31ab3c78b82acd9",
+          "seconds": 0.18
+        },
+        "lowres_wide.traj": {
+          "bytes": 69616,
+          "sha256": "d8115f014f281c14d5e328c0ccf52fdb9d5a746bfa0fcbbdbec10c9992b968c5",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 387932126,
+      "frames_total": 4194,
+      "stride": 21,
+      "frames_kept": 200
+    },
+    {
+      "split": "final_test",
+      "video_id": "41159538",
+      "visit_id": "381868",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 528147675,
+          "sha256": "22b96b15e1d808c9d5ee3aaf114954af40b0a9b2c36073fe57e920ff0fca6a26",
+          "seconds": 24.72
+        },
+        "lowres_depth.zip": {
+          "bytes": 215990546,
+          "sha256": "40a5c38006abb8a341b27f9221243f421660918948b04730514bff358dff9a7f",
+          "seconds": 10.2
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1244702,
+          "sha256": "9f0718363f28f9253a3f86d19fd392d664c52516bf44154b7967466a929adc12",
+          "seconds": 1.33
+        },
+        "lowres_wide.traj": {
+          "bytes": 100108,
+          "sha256": "39f18e7aeea7b6ee0fe4cc92a2cb413acec135068513e72d9ffceb59bc8935b6",
+          "seconds": 0.81
+        }
+      },
+      "download_bytes": 745483031,
+      "frames_total": 6086,
+      "stride": 31,
+      "frames_kept": 197
+    },
+    {
+      "split": "final_test",
+      "video_id": "41159553",
+      "visit_id": "381888",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 641832342,
+          "sha256": "79da0353a2a70b68d2701417e68a89884dbf66ad22575e4fd3b489da42aa3e3c",
+          "seconds": 29.13
+        },
+        "lowres_depth.zip": {
+          "bytes": 254478459,
+          "sha256": "24f17f8b7a7d022ee1075317e1ec653f17eee4fab446a2e98986c1300c8f5c2b",
+          "seconds": 13.84
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1605368,
+          "sha256": "69e4e9656284f9962b7397d11b89a64342e6bf6dcbd08a9400db209849de91c0",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 130226,
+          "sha256": "007cf383eca387d40d14fe4127f8969fdc97b5b5bd2654a3936a09ad9c191435",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 898046395,
+      "frames_total": 7848,
+      "stride": 40,
+      "frames_kept": 197
+    },
+    {
+      "split": "final_test",
+      "video_id": "41159566",
+      "visit_id": "381872",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 1271980378,
+          "sha256": "a074b0348fcfa3edcb8630283a7f9e8fec8bf080f1efe0390056647e855d8453",
+          "seconds": 53.8
+        },
+        "lowres_depth.zip": {
+          "bytes": 453804591,
+          "sha256": "1af8e56dc42b2cd2b4f7875247515b6d4b3e3156d8e3fb792084092031eff1c3",
+          "seconds": 6.84
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2802373,
+          "sha256": "390f180b9e447413316e80bd9c14496c51f09315543c3af92403e854a53c20ab",
+          "seconds": 0.51
+        },
+        "lowres_wide.traj": {
+          "bytes": 227909,
+          "sha256": "dc9452505b0baa900aa878f549df7b6c1851fa5ba4c623cc7c0d90fee9992a23",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 1728815251,
+      "frames_total": 13709,
+      "stride": 69,
+      "frames_kept": 199
+    },
+    {
+      "split": "final_test",
+      "video_id": "41254400",
+      "visit_id": "382854",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 204471893,
+          "sha256": "7381dec401ba76e10db5a3023c34a89b432f3b485e7398be6c2f13de6b5044b7",
+          "seconds": 11.05
+        },
+        "lowres_depth.zip": {
+          "bytes": 95509078,
+          "sha256": "724fdcb1ecd121f15578670524c8cf7b83785f6b4ce93aecc0917f60d1b33021",
+          "seconds": 7.9
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 671854,
+          "sha256": "46f4789c5ee25f864167b3844e9a45d21a9c549b38dd2fc9acb39752761daed1",
+          "seconds": 1.16
+        },
+        "lowres_wide.traj": {
+          "bytes": 53890,
+          "sha256": "b14adc4d80934ac5196333ab9c79525d67d7ac7870bb87a50b7628433dddbfb7",
+          "seconds": 0.64
+        }
+      },
+      "download_bytes": 300706715,
+      "frames_total": 3286,
+      "stride": 17,
+      "frames_kept": 194
+    },
+    {
+      "split": "final_test",
+      "video_id": "42444953",
+      "visit_id": "421845",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 268109906,
+          "sha256": "cf71c76c62eace5523fca3776bcb44a20f9bd4337866646f183add4a83b53f29",
+          "seconds": 12.74
+        },
+        "lowres_depth.zip": {
+          "bytes": 92441771,
+          "sha256": "04b63d8a3546124b23b0e869ca233790f37ad8070e1ba66ec213eb564ef947f6",
+          "seconds": 5.08
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 895866,
+          "sha256": "9daef448c06a500a076630d35396c16f206eee6e54afda073b40b006b699ae90",
+          "seconds": 1.27
+        },
+        "lowres_wide.traj": {
+          "bytes": 73841,
+          "sha256": "32dd370f306a4b546c8ce92da480678c61a444c178385072fd34b027552532ae",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 361521384,
+      "frames_total": 4338,
+      "stride": 22,
+      "frames_kept": 198
+    },
+    {
+      "split": "final_test",
+      "video_id": "42445984",
+      "visit_id": "422024",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 470663365,
+          "sha256": "1975f99149afd50d187bb4e5575aeecfe5ed13d085c61225cc3b285de65a4e50",
+          "seconds": 21.24
+        },
+        "lowres_depth.zip": {
+          "bytes": 197317919,
+          "sha256": "44fa39001981774e5bf95bc2608f63331e13f9e7ab1b26cb576282cc9fb45477",
+          "seconds": 9.32
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1202325,
+          "sha256": "593e16cda506fb0a451eb79506fc76c5bf246e76f9130d9218b8af9e886621f8",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 97255,
+          "sha256": "85433ec07e22d3208863c2d7b6efbe1e93e51e6ce1b802eab5a71ecb2016aa93",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 669280864,
+      "frames_total": 5879,
+      "stride": 30,
+      "frames_kept": 196
+    },
+    {
+      "split": "final_test",
+      "video_id": "42446517",
+      "visit_id": "422391",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 237334013,
+          "sha256": "fc2fdfc657ed1bfbf9ba36ea6ffc4f35b132d1876ad7f2b576d114ff31d5634c",
+          "seconds": 2.63
+        },
+        "lowres_depth.zip": {
+          "bytes": 102118062,
+          "sha256": "8857139a73cddfd809af5b72616f897ba667adc1db89e57b68afd7730e201417",
+          "seconds": 1.65
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 701760,
+          "sha256": "b80eff7ef075ee36b5bd18d32905e56ef845a7cceaad8220ac177f9db9cfec10",
+          "seconds": 0.24
+        },
+        "lowres_wide.traj": {
+          "bytes": 56340,
+          "sha256": "7da72c9b81514c4a4b712304df7b91c987910cbab8ceaaa13800139c960c12f3",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 340210175,
+      "frames_total": 3397,
+      "stride": 17,
+      "frames_kept": 200
+    },
+    {
+      "split": "final_test",
+      "video_id": "42446527",
+      "visit_id": "422386",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 376136887,
+          "sha256": "e9395e39450b0c57ab411dff6db74efa329568e9a90799a4601878e3645823fc",
+          "seconds": 5.89
+        },
+        "lowres_depth.zip": {
+          "bytes": 166653776,
+          "sha256": "5f36439c7f8e513bf2429fbfd78772d0208f2f87a998fa0150744a21d5cb82c9",
+          "seconds": 2.27
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1058657,
+          "sha256": "885a24454a7a28fe3c0ecad0f6c45917f17fb45a74320020b56cb50bd4983d57",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 84441,
+          "sha256": "a11e60b26b4f3baae5fb2a5be20d95b60ab7e3182537b29698e933d167b69072",
+          "seconds": 0.8
+        }
+      },
+      "download_bytes": 543933761,
+      "frames_total": 5128,
+      "stride": 26,
+      "frames_kept": 198
+    },
+    {
+      "split": "final_test",
+      "video_id": "42446533",
+      "visit_id": "422382",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 174700389,
+          "sha256": "a070e424ee064cc6eec50be73e9f9c3bec0ada9f1937cf4a80f61223e9798424",
+          "seconds": 2.34
+        },
+        "lowres_depth.zip": {
+          "bytes": 75613875,
+          "sha256": "aebc8f8881274c37e61778d0852787d84575f75569cd8cea21953e8b21011cb5",
+          "seconds": 2.54
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 505613,
+          "sha256": "fe47aed15cf10b8dd53e42fc149dbbb1846389b2781a9bd7d70e808bb1b6d4c7",
+          "seconds": 0.84
+        },
+        "lowres_wide.traj": {
+          "bytes": 39300,
+          "sha256": "2dfcfa7f92b524d296301a8806bcdd1b6b1e2965ceb599bd163d54c9d37786b4",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 250859177,
+      "frames_total": 2446,
+      "stride": 13,
+      "frames_kept": 189
+    },
+    {
+      "split": "final_test",
+      "video_id": "42446540",
+      "visit_id": "422381",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 390360140,
+          "sha256": "0a17a14713be49357febdc9811d043f03f9be4cb2b93d17e7aa81f50df0c9274",
+          "seconds": 7.41
+        },
+        "lowres_depth.zip": {
+          "bytes": 162961825,
+          "sha256": "7abdbafe1fdaaf5aaf0a8223a28047c14f1b1a846fe110bbf83bd2fc94b6e7f7",
+          "seconds": 1.82
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1108525,
+          "sha256": "2701623b27f720abbe8444f74c341d983ae584050a51677180a3d08ed0a69ad6",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 88573,
+          "sha256": "2d568adc4f7533077d59536ab0e738e7688c079733df5306d6360d993c213c2f",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 554519063,
+      "frames_total": 5367,
+      "stride": 27,
+      "frames_kept": 199
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897501",
+      "visit_id": "422851",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 298861213,
+          "sha256": "2f47dc66bb46b2b94213691f93710fe24c4a48bd0b7b8ff2f523861fb9fcc108",
+          "seconds": 22.7
+        },
+        "lowres_depth.zip": {
+          "bytes": 109277587,
+          "sha256": "13f494860f6fd75eab12d4bd3635ec44c272d2cbc22caab647b576c9368f3f01",
+          "seconds": 7.39
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 863895,
+          "sha256": "5efcdbc7302bd1595b0ae1bf0c7a6c17fe5014794f4693ab1c7171bc01515f49",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 68366,
+          "sha256": "79241d7a798b6c301f7185322d1b4fc49a543de6551f888996eebf86a0440cf6",
+          "seconds": 0.8
+        }
+      },
+      "download_bytes": 409071061,
+      "frames_total": 4182,
+      "stride": 21,
+      "frames_kept": 200
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897521",
+      "visit_id": "422829",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 279790256,
+          "sha256": "94aa35bf8b136afc0ce38341058dd1388f8a0bb11894d57240ad3ecce5d14e9e",
+          "seconds": 22.1
+        },
+        "lowres_depth.zip": {
+          "bytes": 101577389,
+          "sha256": "a8c0227b25936ab54dbeecac8c24bb17c5261892f1ab1a66dd9fe409f26edf7a",
+          "seconds": 3.8
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 755722,
+          "sha256": "c80e1e5bf2193b896a365365c3583ee6c135514346c8e62e6960faa75874340e",
+          "seconds": 1.18
+        },
+        "lowres_wide.traj": {
+          "bytes": 60182,
+          "sha256": "80d45d818803746a6f3b6d0e76b5b9fb91b82cc25ea6debbf5208057e5511917",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 382183549,
+      "frames_total": 3660,
+      "stride": 19,
+      "frames_kept": 193
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897541",
+      "visit_id": "422826",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 327690553,
+          "sha256": "bb41ef64499f1449dff3d2c3a03adc3381a5bd57795ac8501fd444270dc233a2",
+          "seconds": 29.71
+        },
+        "lowres_depth.zip": {
+          "bytes": 127282654,
+          "sha256": "322aad76eb49e4d5a03f2c0c4095f49f84c8cd7c96e004ac74aa6b07bd696d06",
+          "seconds": 7.01
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 888159,
+          "sha256": "19caddcf0f327e5ee1843629523bc08bdb0505b8829fffa79c9f92050d932355",
+          "seconds": 1.31
+        },
+        "lowres_wide.traj": {
+          "bytes": 69561,
+          "sha256": "c3c22a658c211e482f067aebb4103ee201cbef27fe0f1db4e075cd2c7de56881",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 455930927,
+      "frames_total": 4296,
+      "stride": 22,
+      "frames_kept": 196
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897545",
+      "visit_id": "422813",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 150937888,
+          "sha256": "f89c4e8578fd2dc849f5ba63bc19dfdd2b587146b11b7dd522162212459f1ae6",
+          "seconds": 8.19
+        },
+        "lowres_depth.zip": {
+          "bytes": 60386787,
+          "sha256": "86eb9e92edd83c57e53fcc41f0b9cc329820eb1b9d3816b6029608a297fa6f5f",
+          "seconds": 4.0
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 465089,
+          "sha256": "268ec64475b397d118035347cf8dffe420f5a7b3bffea60b0e69ae59b961eb46",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 35176,
+          "sha256": "7321a4f0e158b10fb199e7ff06510c7ee41cf39ce0d6998f2a4f141a147739b3",
+          "seconds": 0.65
+        }
+      },
+      "download_bytes": 211824940,
+      "frames_total": 2249,
+      "stride": 12,
+      "frames_kept": 188
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897552",
+      "visit_id": "422803",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 89815213,
+          "sha256": "342bc3505afef2342c152cdc6d86622d4737b378c17c4badcfffc6ea5649e3e8",
+          "seconds": 6.41
+        },
+        "lowres_depth.zip": {
+          "bytes": 37060821,
+          "sha256": "01975bac31d9f719e410c2fff0aa5b6344a194de476723e22814120cf3b03a09",
+          "seconds": 3.18
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 270544,
+          "sha256": "c818d7bf084892fea9860b26592713373a63e2cbd93e26fe04d538f42d758601",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 18773,
+          "sha256": "55edd76af7bab052d40a0b80a3133e8478406446adcfa151b69f1e253058bbe7",
+          "seconds": 0.59
+        }
+      },
+      "download_bytes": 127165351,
+      "frames_total": 1309,
+      "stride": 7,
+      "frames_kept": 187
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897561",
+      "visit_id": "422785",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 243366280,
+          "sha256": "24ac36e520bd43af951849198097dcf8963309dc34b5ddaa1794f3ae7b22e531",
+          "seconds": 4.74
+        },
+        "lowres_depth.zip": {
+          "bytes": 100911426,
+          "sha256": "7b6396bb99d00cc1e4a3cf32337baa127496e173d8d0dd1a7107a176c3aac3be",
+          "seconds": 2.63
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 633151,
+          "sha256": "bd7f9c7b2449f2db59ae19a35f765c25be4c89767985b35cf29945de389829d4",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 48954,
+          "sha256": "4e1635d5a95e411402628d076cb6b10a6bc60187c69a3f6a8714730aaabaafaa",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 344959811,
+      "frames_total": 3066,
+      "stride": 16,
+      "frames_kept": 192
+    },
+    {
+      "split": "final_test",
+      "video_id": "42897688",
+      "visit_id": "423441",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 896799574,
+          "sha256": "092e5bfef1c3526350f9a739f1273db5ed08d341e252a1af5b9f739c24b1b119",
+          "seconds": 101.31
+        },
+        "lowres_depth.zip": {
+          "bytes": 320829986,
+          "sha256": "73470b79a7397d7a4a79d859cc2bb9c8163b22a60f531ea3132b6e213f04c015",
+          "seconds": 18.63
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2364176,
+          "sha256": "f144b0a2c506ce61dcc993f57d91d546bc378c5d28d7c54fd5fd7ae2ab393b5f",
+          "seconds": 0.6
+        },
+        "lowres_wide.traj": {
+          "bytes": 190484,
+          "sha256": "f86973c47f9c4bcc9c3bb93229e66cbb820db25e77e98fdad684934931337c3a",
+          "seconds": 0.99
+        }
+      },
+      "download_bytes": 1220184220,
+      "frames_total": 11451,
+      "stride": 58,
+      "frames_kept": 198
+    },
+    {
+      "split": "final_test",
+      "video_id": "42899617",
+      "visit_id": "435368",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 243027157,
+          "sha256": "52e4b106d4c05254362fd2a30485626b59fdd221f91a3da59d6ebe55dc413f5d",
+          "seconds": 10.79
+        },
+        "lowres_depth.zip": {
+          "bytes": 100579779,
+          "sha256": "bcdb90b624e9f5867e5a9d1406ac50c2391f99c523503eba28c8862057801461",
+          "seconds": 5.62
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 722682,
+          "sha256": "2292c2f66cc605adc96e41a95158951cec1304e5698463f70fe6d59e51ad6659",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 57727,
+          "sha256": "dee0a949c91057290d9742368d1c2c7ff0d4e9486e009ad63c3ceb4fd0932c52",
+          "seconds": 0.67
+        }
+      },
+      "download_bytes": 344387345,
+      "frames_total": 3498,
+      "stride": 18,
+      "frames_kept": 195
+    },
+    {
+      "split": "final_test",
+      "video_id": "42899736",
+      "visit_id": "435728",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 340134686,
+          "sha256": "bd291c8125c10488de9bdc952be5fc1e08346cb765081d86914d43e5c97f7db5",
+          "seconds": 18.21
+        },
+        "lowres_depth.zip": {
+          "bytes": 157698610,
+          "sha256": "659fb25f92a7a2980aa97ec1443174cbe9c6497ab1b96ed0e75bdc0e5ec83da8",
+          "seconds": 5.7
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1092681,
+          "sha256": "70d857f8e3baabc48cf0ec9b7e6190735237a0e90cb6fec0acf8d65d7fb50293",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 86989,
+          "sha256": "8cb08357e218affa8cab9cbceff274e4a6f87ca53bb04e90d063538f296f19ca",
+          "seconds": 0.83
+        }
+      },
+      "download_bytes": 499012966,
+      "frames_total": 5290,
+      "stride": 27,
+      "frames_kept": 196
+    },
+    {
+      "split": "final_test",
+      "video_id": "44358442",
+      "visit_id": "460419",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 263048633,
+          "sha256": "ab665621c508906d34e3c6d2adf55fd988ad660da427766555c0c9c8872b53e2",
+          "seconds": 11.88
+        },
+        "lowres_depth.zip": {
+          "bytes": 100403033,
+          "sha256": "140dcd542d4a28a44c78735105a215ea9f2ddb09b3fe3a342db6b5c20c7db070",
+          "seconds": 1.55
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 627037,
+          "sha256": "ea16aefab44146f8969a4a1593eb123daab69e8c33013f3174b2422889b3b07e",
+          "seconds": 0.83
+        },
+        "lowres_wide.traj": {
+          "bytes": 50294,
+          "sha256": "21b697c549b5eefa5ad35b21b93ae7e93b63f0a7669e13daa90390a0b4ce3948",
+          "seconds": 0.66
+        }
+      },
+      "download_bytes": 364128997,
+      "frames_total": 3066,
+      "stride": 16,
+      "frames_kept": 192
+    },
+    {
+      "split": "final_test",
+      "video_id": "44358451",
+      "visit_id": "460417",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 605821751,
+          "sha256": "6de3341ed45118928a749dc77a075e6615565959a621ee2fe8f067120324c36d",
+          "seconds": 27.85
+        },
+        "lowres_depth.zip": {
+          "bytes": 216443257,
+          "sha256": "a9f64fb4cf7025b7747e71376710e1da5ef5047b5f44e0c96f7874a091f925b8",
+          "seconds": 9.45
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1377002,
+          "sha256": "c787b7b3962c321a3b91ac4cf97881a2881b589d32112e29f9370c6115798a20",
+          "seconds": 1.32
+        },
+        "lowres_wide.traj": {
+          "bytes": 111531,
+          "sha256": "b32325612d1eb491bf55353bc04c7c640b2f848998c3e0ecec163774bd088d20",
+          "seconds": 0.22
+        }
+      },
+      "download_bytes": 823753541,
+      "frames_total": 6739,
+      "stride": 34,
+      "frames_kept": 199
+    },
+    {
+      "split": "final_test",
+      "video_id": "44358582",
+      "visit_id": "460410",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 321833514,
+          "sha256": "fa0fbd11e43b0c3a08b05e282acdeddb7b6674b00bc3477b32e3ca27ee7dbd82",
+          "seconds": 13.9
+        },
+        "lowres_depth.zip": {
+          "bytes": 130862193,
+          "sha256": "db1dde851e6e6ac902ea72d93dc2d549f2b3080691460caed6cb81dc24eab6af",
+          "seconds": 6.79
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 884189,
+          "sha256": "98a37d8a4e486f7046b856ac06d043970c8e683762a278f8e07b5b84aa213a55",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 70395,
+          "sha256": "948a881a3de53c6bf1c8e5df167abd8be0659b7f53bf7544a38c7df6ce64ac7f",
+          "seconds": 0.78
+        }
+      },
+      "download_bytes": 453650291,
+      "frames_total": 4322,
+      "stride": 22,
+      "frames_kept": 197
+    },
+    {
+      "split": "final_test",
+      "video_id": "45260898",
+      "visit_id": "466192",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 156662334,
+          "sha256": "4fbcd7cff7d4c11c4901081ecc07b0f5323503cf9adadceb341f58786cbe5e13",
+          "seconds": 9.19
+        },
+        "lowres_depth.zip": {
+          "bytes": 69825392,
+          "sha256": "66487d19c6f495f23a812d38b652b0cac6e5a8470d8b53f0ed25ee34e6a58505",
+          "seconds": 4.98
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 398000,
+          "sha256": "00f35eedd3dd9ca45422d94d3b4c86ee02bd4d6747b1fd5fb886cb2f5f0c8365",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 30795,
+          "sha256": "771d9697d2e1ba8350b0c290e8df4fe6b482f31ee814315f9cc6549f185b1a07",
+          "seconds": 0.19
+        }
+      },
+      "download_bytes": 226916521,
+      "frames_total": 1987,
+      "stride": 10,
+      "frames_kept": 199
+    },
+    {
+      "split": "final_test",
+      "video_id": "45260920",
+      "visit_id": "466183",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 436602822,
+          "sha256": "4dff2c361132493069215e100dca9c8fd35b3e0ab8af41d21e5a7437193671aa",
+          "seconds": 24.17
+        },
+        "lowres_depth.zip": {
+          "bytes": 164486041,
+          "sha256": "ba2aac23127bf4f6f4a6f1693926c94c036c03f80390b8a4c742f14002bd21f8",
+          "seconds": 1.8
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1025644,
+          "sha256": "42b2fdb63ade0e010ad6734264a1dc64c8dabd8cfa127ada87b8ebd6ba6656e7",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 82214,
+          "sha256": "4ed88ddeb9e38af70a6b439520c57e703514a0f0469ef4c65dd01b26430ac16c",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 602196721,
+      "frames_total": 5067,
+      "stride": 26,
+      "frames_kept": 195
+    },
+    {
+      "split": "final_test",
+      "video_id": "45261179",
+      "visit_id": "466802",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 145778904,
+          "sha256": "3814b5f3b72c6f39337e04394d9d7b3c7dc7ed33520fb886115721949d8fde96",
+          "seconds": 7.14
+        },
+        "lowres_depth.zip": {
+          "bytes": 60998891,
+          "sha256": "f866e27fb1d695504750d71e3629ffc2908bf16499da470a974f4421c1c16f74",
+          "seconds": 3.83
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 439499,
+          "sha256": "81d7cd7b42f337da320c1c5946c3f3b934c068f2f211dd5db9c5ed337a87e5d6",
+          "seconds": 1.11
+        },
+        "lowres_wide.traj": {
+          "bytes": 35084,
+          "sha256": "d8d814e2395560ae882cc73a6e06ffec442620a4920c26538b08c68e78162c4b",
+          "seconds": 0.65
+        }
+      },
+      "download_bytes": 207252378,
+      "frames_total": 2170,
+      "stride": 11,
+      "frames_kept": 198
+    },
+    {
+      "split": "final_test",
+      "video_id": "47331262",
+      "visit_id": "468267",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 293132777,
+          "sha256": "f129c48e529a13b06b3587e7c29d5861dccf5f697802178e319b0ccb64fd767d",
+          "seconds": 12.77
+        },
+        "lowres_depth.zip": {
+          "bytes": 122739593,
+          "sha256": "fbabfc4fa16538c5bf1f605fdfe9b2b3c0577b4e26f19cf9c93790f64f15e4ae",
+          "seconds": 7.08
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 847459,
+          "sha256": "b0cee6e34ab76395afdab5a6a4ec6643e95450a9c4bdc3916e4f1bacd3cdfcc7",
+          "seconds": 1.27
+        },
+        "lowres_wide.traj": {
+          "bytes": 63626,
+          "sha256": "a4e912e413a3eb32718da2591172c5b935a27cd064fae2246e30ff3c8687f75e",
+          "seconds": 0.63
+        }
+      },
+      "download_bytes": 416783455,
+      "frames_total": 4142,
+      "stride": 21,
+      "frames_kept": 198
+    },
+    {
+      "split": "final_test",
+      "video_id": "47333440",
+      "visit_id": "467176",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 272550270,
+          "sha256": "4f9fd8ae2189b682df979ec2e1f0f54e806856ed889c41bc7d1c7e7fff9d80f6",
+          "seconds": 2.67
+        },
+        "lowres_depth.zip": {
+          "bytes": 86797326,
+          "sha256": "3ec52f1d454294c07db5dcdaf256dc846b1f76ee1f92d1b4af7b716b254bad4b",
+          "seconds": 1.23
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 650531,
+          "sha256": "6c73443655297494d5f95804c7d028e5a54b96afb17a9b349665466c150537c4",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 52510,
+          "sha256": "e4af06fd3289740eeeaf7fed648a689efcc66e7f828a107a2924e6e7fa65a1a9",
+          "seconds": 0.64
+        }
+      },
+      "download_bytes": 360050637,
+      "frames_total": 3179,
+      "stride": 16,
+      "frames_kept": 199
+    },
+    {
+      "split": "final_test",
+      "video_id": "47333452",
+      "visit_id": "467172",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 264378906,
+          "sha256": "e1a0e36745ef383da9f15980df8802a91e257c68a21c3ef8ebc088f5fae8248e",
+          "seconds": 11.24
+        },
+        "lowres_depth.zip": {
+          "bytes": 97098044,
+          "sha256": "be244b5a91c910bc4a32b1bf941ddddcba2ef852dca4d51115ced26a36f4af9c",
+          "seconds": 1.09
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 642164,
+          "sha256": "e0dcbbfad17142daa2365f9d6b6546efc456e886de8ece25f6c55d692d69285d",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 51325,
+          "sha256": "e38be2eecba9adae058a9a55ba14f4458d3f78ef420a8231722535acafb93b8d",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 362170439,
+      "frames_total": 3138,
+      "stride": 16,
+      "frames_kept": 197
+    },
+    {
+      "split": "final_test",
+      "video_id": "47333916",
+      "visit_id": "467311",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 436848359,
+          "sha256": "5d2f9480f51f53b8298880c1ddf4307f152e22f6dc4011eb17c3957ae5516d16",
+          "seconds": 17.43
+        },
+        "lowres_depth.zip": {
+          "bytes": 155219337,
+          "sha256": "cf9f9c071694e0056be8d68a85e6ce7de32b7cc6ea3f0ffc84bc285bb82e869e",
+          "seconds": 1.65
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1061177,
+          "sha256": "986c9d8c3f610422aee20addf6cf312033dd5db96c0ca98f5dd48488d827d915",
+          "seconds": 1.3
+        },
+        "lowres_wide.traj": {
+          "bytes": 85410,
+          "sha256": "e5548f4505fe5272ee3c51aa804aa314c05da6cbf6a6a45850126f0e55e4cc56",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 593214283,
+      "frames_total": 5189,
+      "stride": 26,
+      "frames_kept": 200
+    },
+    {
+      "split": "final_test",
+      "video_id": "47333923",
+      "visit_id": "467306",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 284286611,
+          "sha256": "e92c0eace8b4c1dc295cb4751c2d4e0bcbf410e2059b8f1fb0fc6b9a5b3ff57c",
+          "seconds": 11.91
+        },
+        "lowres_depth.zip": {
+          "bytes": 92248386,
+          "sha256": "5638875dbf8b28827870b9f43e12c67ed676daadeb544f0e2b6e782d32232714",
+          "seconds": 4.98
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 733873,
+          "sha256": "3fa783ea53044c57c3b56caa6da7ea4f71635b2d2bb809a2a987eefa06bd1c33",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 59473,
+          "sha256": "7533761e76ad34274644e2e41489b551bf66aa6d59c67c703aa11f1ec36ba7dd",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 377328343,
+      "frames_total": 3588,
+      "stride": 18,
+      "frames_kept": 200
+    },
+    {
+      "split": "final_test",
+      "video_id": "47333927",
+      "visit_id": "467305",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 337116088,
+          "sha256": "b1c3365e3d0522e57386a7a96f59d86d38c13d5d8a8b787d58242a176814382f",
+          "seconds": 14.59
+        },
+        "lowres_depth.zip": {
+          "bytes": 131325844,
+          "sha256": "8c80931c666d5d3d3ca00b606c1b158b19a39b3e1703622f975c629f598720a0",
+          "seconds": 1.4
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 879383,
+          "sha256": "7d9acb13f4293551f4dba55055186711d4be8685fb749b040635823d653bc0b3",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 70569,
+          "sha256": "7a612d489e287d0d637f211f4321bc35ec1f38ef8404c93b879c9b837e17477c",
+          "seconds": 0.7
+        }
+      },
+      "download_bytes": 469391884,
+      "frames_total": 4301,
+      "stride": 22,
+      "frames_kept": 196
+    },
+    {
+      "split": "final_test",
+      "video_id": "47334360",
+      "visit_id": "468141",
+      "fold": "Validation",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 992135624,
+          "sha256": "0b3706650735c4cacbf624d436c60b388494ec8ca367db3c7b92e1da91762a63",
+          "seconds": 40.21
+        },
+        "lowres_depth.zip": {
+          "bytes": 350956386,
+          "sha256": "3ba127ff6d692834bae9a1874ce02929739dc75a6959c3321024cbd89b472b04",
+          "seconds": 15.09
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2582379,
+          "sha256": "4f3eccf38c1411c42355fcf38641894d266ddfdb3a9355944d390a22aae27f95",
+          "seconds": 1.41
+        },
+        "lowres_wide.traj": {
+          "bytes": 207922,
+          "sha256": "aab3ae91b0d1c3bf6e534a7e16a997624869cf7d30e9921d5aeb717a12fdf559",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 1345882311,
+      "frames_total": 12628,
+      "stride": 64,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "40966448",
+      "visit_id": "379881",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 175614035,
+          "sha256": "9b45b487a6abff9a7dcb2d0f8671de0d41ccc71d772f1b13f1b5b959782b3173",
+          "seconds": 3.85
+        },
+        "lowres_depth.zip": {
+          "bytes": 71044635,
+          "sha256": "ed299c8c494779b3a81982819daf2f1ef9b5cbc70e62900773c2e6c1b7369ca3",
+          "seconds": 1.67
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 516452,
+          "sha256": "72a8e099f6e57dfc3e6ad2f502c01a621a234b4025df75cfa66318d20c3b21b3",
+          "seconds": 1.13
+        },
+        "lowres_wide.traj": {
+          "bytes": 41519,
+          "sha256": "02c54a36ca0871341a20d2407c608080039823d8774db782836c6b95ce2b4918",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 247216641,
+      "frames_total": 2577,
+      "stride": 13,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41048093",
+      "visit_id": "381452",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 310289642,
+          "sha256": "229990d16ff7d88f012e26635b27e390d3801edaca3cf7b8eca82c23a18603c2",
+          "seconds": 28.9
+        },
+        "lowres_depth.zip": {
+          "bytes": 124497489,
+          "sha256": "ac538334e96b05db3297ef82991bac88bc2af35f4552d7e6aabdd76a4e21d467",
+          "seconds": 4.81
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 770563,
+          "sha256": "983bf092ca2c6c26f1b1f7e4226463cf0a498800bdfbed9a23e49400586cca32",
+          "seconds": 1.19
+        },
+        "lowres_wide.traj": {
+          "bytes": 62078,
+          "sha256": "2ba283bbec5c5c37e98e6f438263beb758977c9cdb26df902db388b1c3b91c12",
+          "seconds": 0.64
+        }
+      },
+      "download_bytes": 435619772,
+      "frames_total": 3810,
+      "stride": 20,
+      "frames_kept": 191
+    },
+    {
+      "split": "train",
+      "video_id": "41048113",
+      "visit_id": "381440",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 231984399,
+          "sha256": "dee4b6343bb8c0dad11b3632eb4133755cc1f5109aa5d6537a3685d25e145cb7",
+          "seconds": 16.89
+        },
+        "lowres_depth.zip": {
+          "bytes": 95814748,
+          "sha256": "7adc82eadabc0b6089f57e0bb622d53f6d19440e7073c5a779329c463b60cc61",
+          "seconds": 5.81
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 700657,
+          "sha256": "5c9727180e99f694bf5fa45e5a9c605637b569d905851b97228f4d7f68a72f84",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 56333,
+          "sha256": "208021fb9ff881f7fe7a602e067076ac464919932d2d143fa905881f06f010e4",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 328556137,
+      "frames_total": 3462,
+      "stride": 18,
+      "frames_kept": 193
+    },
+    {
+      "split": "train",
+      "video_id": "41048240",
+      "visit_id": "381542",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 810253959,
+          "sha256": "54fd9345c3c094f0cca50783bd6b3073904c75d096778c1c51bd4b32c330a997",
+          "seconds": 33.32
+        },
+        "lowres_depth.zip": {
+          "bytes": 260655524,
+          "sha256": "c96777eeb5cf0ef5154b35ceb552389efa9e8272c37ca5169313e3b3687e9c29",
+          "seconds": 11.43
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1953202,
+          "sha256": "5544a1e39885039ee856207b5ce3b31ea3fd0bb818b9368561396a7ae2c655fd",
+          "seconds": 0.19
+        },
+        "lowres_wide.traj": {
+          "bytes": 158528,
+          "sha256": "bf689ced80ef5556e46f8ae06a70c211a703d2f83cafddf9833684a1592b0e4e",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 1073021213,
+      "frames_total": 9747,
+      "stride": 49,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41069077",
+      "visit_id": "381614",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 434182954,
+          "sha256": "73bb33b9321802edd49edb2589081205e05ad7e6b46157f8e70145cb94a3e738",
+          "seconds": 18.23
+        },
+        "lowres_depth.zip": {
+          "bytes": 135453375,
+          "sha256": "8348941ca741778aeda27923e5b29e0f2bb97a5dc6b8d196a3858452259a9152",
+          "seconds": 6.64
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1420725,
+          "sha256": "3536c6201b00e14eb6f7993369da16101a8b7ecbf0240278974e46d55136ddb6",
+          "seconds": 1.29
+        },
+        "lowres_wide.traj": {
+          "bytes": 115834,
+          "sha256": "024ee2e891b415ad1db212d26521ee59e8dfb9eea2aec801564b7e715567b22d",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 571172888,
+      "frames_total": 7017,
+      "stride": 36,
+      "frames_kept": 195
+    },
+    {
+      "split": "train",
+      "video_id": "41069142",
+      "visit_id": "381816",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 340582495,
+          "sha256": "78baf4f9a5d5e9b56d40d32c721788dad59201aac2fb61dc6fedbd15ef0601c9",
+          "seconds": 2.6
+        },
+        "lowres_depth.zip": {
+          "bytes": 137314526,
+          "sha256": "e201ed0f7374839ec06cf59efcaa4dc0626befcaf92805c386eb5f2685a67fd7",
+          "seconds": 2.1
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1069927,
+          "sha256": "a1997b0fd57913eea1e4ec37ed93c723bdb22ee110ef12d7197555f113c149b2",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 86090,
+          "sha256": "07c6ec235e9896004223ce00bd2729400d84820e25bd2286b6c2c59f9097f966",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 479053038,
+      "frames_total": 5347,
+      "stride": 27,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41097991",
+      "visit_id": "382149",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 183413450,
+          "sha256": "b2a3dc2dd103a15f35283bdd3857d4b5dbf5f4aed600059cf807eabcad6ddd18",
+          "seconds": 8.74
+        },
+        "lowres_depth.zip": {
+          "bytes": 60546173,
+          "sha256": "c4413bdbd32168bbd17194234d32a9c3d4f6dfb58ecb917eba9f035db79e343c",
+          "seconds": 1.32
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 532078,
+          "sha256": "07b44da6ebe3769d7e63aa896262fde5c35000d4bc8e3284480004a4e19b3077",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 41174,
+          "sha256": "cd4867f3b3a0feefff8562a523ff2651f33fa01cd32f0c99ec7c049b63a25e57",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 244532875,
+      "frames_total": 2626,
+      "stride": 14,
+      "frames_kept": 188
+    },
+    {
+      "split": "train",
+      "video_id": "41098000",
+      "visit_id": "382148",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 520996082,
+          "sha256": "6532b6c854a9b027d345c389323bedbf9ce8eb820c657106ad3fffa56d0b51cc",
+          "seconds": 22.76
+        },
+        "lowres_depth.zip": {
+          "bytes": 244479957,
+          "sha256": "b2897b0ccbcd9b6fab689c84a000883a7ea551ab2cd70b3fab25eb8a15baf68a",
+          "seconds": 11.04
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1751696,
+          "sha256": "0e6689d9da39d5da04d8cd45d3271277ba5b0255b4c7c5b2a0f87903a33781a6",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 141373,
+          "sha256": "0837ccc655a0d7edfc07fbef21f11f2ff86a879f4c5b7ac93e371bbf581373a4",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 767369108,
+      "frames_total": 8653,
+      "stride": 44,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41098103",
+      "visit_id": "381874",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 242091480,
+          "sha256": "9fc00eebcbef448e9d16262c7cab3a81027d9efe814434381c42548e9d82745f",
+          "seconds": 2.41
+        },
+        "lowres_depth.zip": {
+          "bytes": 104494235,
+          "sha256": "a228a5e41f2e89a6690a2bdd7489a6bd6dee8c37bb4a805376224967a43fb045",
+          "seconds": 1.63
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 778950,
+          "sha256": "57bace7c8bf244f9d3fb8f32f08b325d317af87bcbec83a267a7f0415cf1c898",
+          "seconds": 0.71
+        },
+        "lowres_wide.traj": {
+          "bytes": 61351,
+          "sha256": "212efbf6e2b73f5d23e8b021a5379e1c4b72cd80159b3290e92e6ffa74546b24",
+          "seconds": 0.22
+        }
+      },
+      "download_bytes": 347426016,
+      "frames_total": 3845,
+      "stride": 20,
+      "frames_kept": 193
+    },
+    {
+      "split": "train",
+      "video_id": "41098171",
+      "visit_id": "382116",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 445312709,
+          "sha256": "fcec2254e60c773cf3545632da7bffffb027ffa48dc61813b8e486a878704b62",
+          "seconds": 5.14
+        },
+        "lowres_depth.zip": {
+          "bytes": 187840977,
+          "sha256": "21f002331cb8ccfca097d00e4438133189bb6df0dfc54c4907e50733a3aa1fe1",
+          "seconds": 1.97
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1296834,
+          "sha256": "7b198a90d473fb8dce6837800c3b34bef3d5cbdfa9685a25520afaf7bfc5afc7",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 104552,
+          "sha256": "d11f8e0669ebe2c98fe2027a0c584b45f45a83b2fc6e6374fe46b21bf1fbcfcd",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 634555072,
+      "frames_total": 6460,
+      "stride": 33,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "41098182",
+      "visit_id": "382115",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 265073582,
+          "sha256": "52c10dff4e55e68ee50e96b090e9e296422f1fef38d01982ad641bb6f919d6c9",
+          "seconds": 11.64
+        },
+        "lowres_depth.zip": {
+          "bytes": 112350916,
+          "sha256": "d489a1ea050b3ba43bc88f030139a0c4c6a34fb573d3792e1693bbac35926d81",
+          "seconds": 5.88
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 882160,
+          "sha256": "69c6b0b374ad7b10e30d0530e63f6aac64a579ed235a28ba2001e6907d1b81ca",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 70260,
+          "sha256": "cdada4c29115b057cce4aed6660d67883bd601aeb296e73b61815de3785e3f79",
+          "seconds": 0.66
+        }
+      },
+      "download_bytes": 378376918,
+      "frames_total": 4353,
+      "stride": 22,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41098190",
+      "visit_id": "382113",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 152510820,
+          "sha256": "c128a07970860d8caa1a1aed4e57e02de422962053683ecce0a1c059004cea48",
+          "seconds": 7.23
+        },
+        "lowres_depth.zip": {
+          "bytes": 65651012,
+          "sha256": "ce2c0f246df92553eac2b48689236fa8a0965f5175f90e90a9271709abda5f9d",
+          "seconds": 1.14
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 523157,
+          "sha256": "c6157b9f29221fd84e0e4617b6959f940fc24422cd29dd3b054eb5309fc0c21c",
+          "seconds": 0.18
+        },
+        "lowres_wide.traj": {
+          "bytes": 42574,
+          "sha256": "91c2d8c9ee4b4eb71c4503d24b640e963553013f49810a0f3f7bec2c97da5e2e",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 218727563,
+      "frames_total": 2582,
+      "stride": 13,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41124824",
+      "visit_id": "382141",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 519896645,
+          "sha256": "6a429571dc1713312051afa4a14aeedb2abddb376bfb67453497d8c05810d6a7",
+          "seconds": 21.07
+        },
+        "lowres_depth.zip": {
+          "bytes": 162511397,
+          "sha256": "3a86455de0de2ed1b5d1f85a996daf28fcd28263ed3b4e0c8a3b5f4bfff2961f",
+          "seconds": 7.73
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1433070,
+          "sha256": "b6abd00830b82a7ea0cf25e5518fba1ed896db42c846bf958bdb71df771fe9b5",
+          "seconds": 0.51
+        },
+        "lowres_wide.traj": {
+          "bytes": 117984,
+          "sha256": "bdbc8b71246b529c654038308a36209d748d6c700b3d8e68eaebb6d1dfd7c59c",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 683959096,
+      "frames_total": 7091,
+      "stride": 36,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41125011",
+      "visit_id": "382458",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 339114087,
+          "sha256": "ff9e251b571185fb19519ce9a4a3447473e5ec4f2ebb618d83cc888090660972",
+          "seconds": 31.51
+        },
+        "lowres_depth.zip": {
+          "bytes": 147345250,
+          "sha256": "78fc4ed3c25af80e172995214a88523b7f0ffb2d348f3420c95b38fd3511daae",
+          "seconds": 5.51
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1113161,
+          "sha256": "5183d0311eb64895dd05e2ae80e32f9176e13ce3d40a2f4377e9388c6aaab4c3",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 91141,
+          "sha256": "f0f628bfd854f0778768df7abcd1a71c1c39dea582341bb0697ed8d6ea2a49db",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 487663639,
+      "frames_total": 5497,
+      "stride": 28,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41125380",
+      "visit_id": "382448",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 456377528,
+          "sha256": "add711be166881cb3143b2bd28bb6f0cb3864dd34f7ccccf19a3542db54e0600",
+          "seconds": 9.28
+        },
+        "lowres_depth.zip": {
+          "bytes": 156081849,
+          "sha256": "8da217f393160c131360d3b96d375b84e239088d342fee16145b9de98c3fbd4b",
+          "seconds": 3.71
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1260474,
+          "sha256": "523731adbc682ed9caa33da7d388b83e81ed3f0d330dc2cfcba843ac2ab70aea",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 101917,
+          "sha256": "93653ad50f4262d180678ec75e96f2e40ae6b0f93dc45f012d3dcf9cddfca4b3",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 613821768,
+      "frames_total": 6292,
+      "stride": 32,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41125438",
+      "visit_id": "382441",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 555708341,
+          "sha256": "9e80e0ec473c20f25351df5d848e74882d933871fbcc48e18483d8a2bc627557",
+          "seconds": 7.38
+        },
+        "lowres_depth.zip": {
+          "bytes": 205982271,
+          "sha256": "ccfef09632f8d17f0d91e256812fe5e1a11c251500c4344262a9ef31493fef82",
+          "seconds": 3.64
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1587974,
+          "sha256": "eab99cde0917f4170df331acae415317d87e695fd424a6c3c727e07e437b6b55",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 127543,
+          "sha256": "44515c9ffb9c572ffd3d154f931fc4acfb1f295d76a31bd3c992c6c0160445fb",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 763406129,
+      "frames_total": 7838,
+      "stride": 40,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "41125478",
+      "visit_id": "382438",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 354850435,
+          "sha256": "5c5fd9b48758e49d9049a4a38615e4d50221f1ae6ce075af964a8417bba1093e",
+          "seconds": 13.82
+        },
+        "lowres_depth.zip": {
+          "bytes": 115960400,
+          "sha256": "b18343bdb97bf42f059f147857f31305bb09b7cfa08d0455acd32ecafb017019",
+          "seconds": 5.41
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 988503,
+          "sha256": "ce4659a3b947cbcbe82996e790e4d6f80b8723f4223994adfcdab629f97ad436",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 79933,
+          "sha256": "009865911e0659e565728840a7b015d9d3b820bc01e01d98b7a917337071143d",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 471879271,
+      "frames_total": 4879,
+      "stride": 25,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "41125508",
+      "visit_id": "382437",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 308254215,
+          "sha256": "4fb241c6c0d116d10f1cf50ad687a8252dca04d868d05b6b85e42dbedf1e3a25",
+          "seconds": 13.53
+        },
+        "lowres_depth.zip": {
+          "bytes": 105859240,
+          "sha256": "5235c47600d66b4f58a39e685c520aa795368c229dffddef27549680067d11d7",
+          "seconds": 5.84
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 797012,
+          "sha256": "094d75167c62bb6a150911844913533f992cd42f9b07ef7ac68854b1911d828d",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 63734,
+          "sha256": "5ae9f02203413d9897cf25c6749cd389ac4a4247da630ec5153425febf185cd9",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 414974201,
+      "frames_total": 3937,
+      "stride": 20,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41126297",
+      "visit_id": "382313",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 658610921,
+          "sha256": "dc4da59ce7fa9efd6b7079335250214d6198250d15dce12b0e60c193f64fbba6",
+          "seconds": 28.04
+        },
+        "lowres_depth.zip": {
+          "bytes": 221925132,
+          "sha256": "a9cb827f688e447de12f310fd2fa272b64214d347e02503bb17205af483057fd",
+          "seconds": 10.35
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1836483,
+          "sha256": "ea8e28e21fbe83168410a237d07d73cc9121c2acaa0926fe20f17f246fbe79e1",
+          "seconds": 0.55
+        },
+        "lowres_wide.traj": {
+          "bytes": 147615,
+          "sha256": "2c3c32b9dc9b169a6109ba7079ec283a8d2521b8f2bcfb7aa50e51807bed7765",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 882520151,
+      "frames_total": 9073,
+      "stride": 46,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41126452",
+      "visit_id": "382630",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 268494878,
+          "sha256": "f98ae7ec8f4f0249eba8b0c216cde12182b9f052f48e76b9a2bff0387e6e4dde",
+          "seconds": 24.69
+        },
+        "lowres_depth.zip": {
+          "bytes": 79996942,
+          "sha256": "2b3a5dbef24ba5ad5557e11713655b3f5d7ef7de05a3bafeaa78e76e68ea49ac",
+          "seconds": 4.63
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 717110,
+          "sha256": "f7ba185ff5df1ac18778494f976593c6cbbe9b956a15a875c826f595c72f3941",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 58051,
+          "sha256": "ee90bc7649ec6aeb77f9f5be65fa168a8c7dd603f8499765bcb801fa475c5b54",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 349266981,
+      "frames_total": 3544,
+      "stride": 18,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41126461",
+      "visit_id": "382628",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 464503347,
+          "sha256": "8a86135e99373f6d84ece57a2ec5286db25fc9e5f0a491a260a95fa2bb1968a9",
+          "seconds": 21.55
+        },
+        "lowres_depth.zip": {
+          "bytes": 179044605,
+          "sha256": "e008989a3d4eed5bf01c09b50153ef24b6d9b0febd92f1b10fad9591b168167c",
+          "seconds": 9.55
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1514694,
+          "sha256": "5d126e39a8fcf6709c7df846de3e8a8ae9d4faabe342dd07c9f7839cdcdd45f6",
+          "seconds": 1.42
+        },
+        "lowres_wide.traj": {
+          "bytes": 122576,
+          "sha256": "b4bf2d22fa543270bebeb235c2b26a85eb24fde00299faccd3c1f4a930e9b0d0",
+          "seconds": 0.25
+        }
+      },
+      "download_bytes": 645185222,
+      "frames_total": 7483,
+      "stride": 38,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41126510",
+      "visit_id": "382978",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 397311923,
+          "sha256": "d35e25b15b6414ebcc6b879bdbcbbbedf7c6c64e98fb3a2fce8c580c34451f9f",
+          "seconds": 16.93
+        },
+        "lowres_depth.zip": {
+          "bytes": 149123908,
+          "sha256": "9f1704e4f084bcf72fb1f032d375705cf223bd4ab2e583ecbc0a66e3fbf8ba96",
+          "seconds": 7.28
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1051911,
+          "sha256": "b86855fffec2638eecdcc05c4b810c9cdde7b3cd464bbc7b7a4230ab03241469",
+          "seconds": 1.3
+        },
+        "lowres_wide.traj": {
+          "bytes": 85180,
+          "sha256": "2a3745d24aa1882824c58aa185db1f82f368e266f0684cfe759b17219809ecdc",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 547572922,
+      "frames_total": 5200,
+      "stride": 26,
+      "frames_kept": 200
+    },
+    {
+      "split": "train",
+      "video_id": "41126518",
+      "visit_id": "382971",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 210104506,
+          "sha256": "d44e5f1c1bbc4a888ec115d749edb88c7453c4a9871cadf3475fe764aae56de7",
+          "seconds": 9.63
+        },
+        "lowres_depth.zip": {
+          "bytes": 78316891,
+          "sha256": "3d8486ebfb9d01b80823cf986ce6d5157e921f7fb9e4f1ca7392210a35b99c8c",
+          "seconds": 4.36
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 595046,
+          "sha256": "587e1d40c165d7f82f7ba9bb0c0daf25079b0626c0cc15d4bd46a7a35cfb50d5",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 48653,
+          "sha256": "940981fe910e9c4eb3be77df27e0a4d8f1fdf42220a22e45dcc97bcac7abde27",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 289065096,
+      "frames_total": 2937,
+      "stride": 15,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "41126550",
+      "visit_id": "382962",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 183951077,
+          "sha256": "a4832921112ced7315ed5ccd5cb31b680bd2781d64cb7a40349bbee099401148",
+          "seconds": 8.91
+        },
+        "lowres_depth.zip": {
+          "bytes": 74447441,
+          "sha256": "57b2960f10fcaab29ecaa03849eb12c11304f608cdce4a37825382864a09115a",
+          "seconds": 4.4
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 551295,
+          "sha256": "a7c7297fa735e590960f8f330e645fe9706e491f62ab1c270c4d0e0780e316ac",
+          "seconds": 0.51
+        },
+        "lowres_wide.traj": {
+          "bytes": 44517,
+          "sha256": "232cfb078dc1b7b400c26ce0ad738d89358a93532821184b36651b4538dbb3cc",
+          "seconds": 0.21
+        }
+      },
+      "download_bytes": 258994330,
+      "frames_total": 2723,
+      "stride": 14,
+      "frames_kept": 195
+    },
+    {
+      "split": "train",
+      "video_id": "41126585",
+      "visit_id": "382968",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 241498858,
+          "sha256": "941c3949289189b4bb3e396c3b13c16985b94391515435c58a8f882a5b73f69e",
+          "seconds": 10.9
+        },
+        "lowres_depth.zip": {
+          "bytes": 84926983,
+          "sha256": "3c620a07a4bc0ad587ba344e39db0bf655d8d93d4cc2e8ce46f39fb7c8859117",
+          "seconds": 6.43
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 814555,
+          "sha256": "b86800c9f38a9bc1ce963d1f0f5f76b6984fae2b0db2e01e20c7642c2ff03261",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 66258,
+          "sha256": "29d89348f57ab73f24a70256894f0a1819533545f29f965e5c15fdaee43215bb",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 327306654,
+      "frames_total": 4023,
+      "stride": 21,
+      "frames_kept": 192
+    },
+    {
+      "split": "train",
+      "video_id": "41126644",
+      "visit_id": "382645",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 315742415,
+          "sha256": "94c4a4ae6e475e906e712852f563945783ace38254bce2f4b960ef22b6331f67",
+          "seconds": 13.37
+        },
+        "lowres_depth.zip": {
+          "bytes": 130890838,
+          "sha256": "dc6328ab5e140c3a505a1a39d2f6c433ef9a2b3814339580eea524a9759e39bb",
+          "seconds": 5.04
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 936080,
+          "sha256": "186e4f82230dc697aae3bda0a02d6eab894c31a68cc79898c5fe463b562c3cc2",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 75149,
+          "sha256": "c64d0d3a3f88e9b747a8abde664c51bd0e6de77b6bbe1d8b308720b7e45dd1ff",
+          "seconds": 0.5
+        }
+      },
+      "download_bytes": 447644482,
+      "frames_total": 4669,
+      "stride": 24,
+      "frames_kept": 195
+    },
+    {
+      "split": "train",
+      "video_id": "41126681",
+      "visit_id": "382638",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 279862947,
+          "sha256": "42901ff374b949a6a2f38918f889eac01cfb2ca2e7533dbd6a6fd99d83fe3798",
+          "seconds": 6.12
+        },
+        "lowres_depth.zip": {
+          "bytes": 105515827,
+          "sha256": "1df77ee16d16bbb5cd4070c245f185a6aeae22d1b12d8f35877d7e163796c4bf",
+          "seconds": 3.88
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 861057,
+          "sha256": "2e13fe164a2615d512c3de5c5da6c0cfea824262d2a4c81e68ae9c2249f0447a",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 68947,
+          "sha256": "0fc95b1a247a093025928162963c5ab8bc74633a1e869b0264102d532511c43b",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 386308778,
+      "frames_total": 4249,
+      "stride": 22,
+      "frames_kept": 194
+    },
+    {
+      "split": "train",
+      "video_id": "41126700",
+      "visit_id": "382633",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 891663568,
+          "sha256": "3f987bc2f015e52aa69d2ea36b95fbac755a14c37c7a195dabd0f85f907b17bc",
+          "seconds": 10.97
+        },
+        "lowres_depth.zip": {
+          "bytes": 318970002,
+          "sha256": "90c4337bcdd82bc3eed543259778c7ac9f56c3175ce9293776e0b4027b569c1c",
+          "seconds": 4.28
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2270926,
+          "sha256": "5e098c62b1795dd4053a1fe3783b0f85c159445a3473860c38d24fa220315615",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 182495,
+          "sha256": "98166e8f67c175db0a682bc0dc7ca141a0a3a72f10c43c0424288bf8166ff7da",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 1213086991,
+      "frames_total": 11209,
+      "stride": 57,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41126727",
+      "visit_id": "382840",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 209691671,
+          "sha256": "415326deaf5bbbd709ee80b7fc9abf069e92c92252906874576ea4582ae4a0f5",
+          "seconds": 3.09
+        },
+        "lowres_depth.zip": {
+          "bytes": 85958003,
+          "sha256": "524a9c75c62e88993b197d2928ddd86a7094a0a2a241089b4febd89f959aa635",
+          "seconds": 2.06
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 631901,
+          "sha256": "60046952dd9622113c28b653da6f8dd355e7980162c42a1672f8da820baa1394",
+          "seconds": 0.58
+        },
+        "lowres_wide.traj": {
+          "bytes": 51070,
+          "sha256": "20e575ef15b52fd3053281ab83c9d3f69bd8eacdd6ecedf8e5fa0aa21cfec354",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 296332645,
+      "frames_total": 3118,
+      "stride": 16,
+      "frames_kept": 195
+    },
+    {
+      "split": "train",
+      "video_id": "41126754",
+      "visit_id": "382832",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 424558331,
+          "sha256": "00977e63a016017d90024983f211577819f738374698aade7c7452c014ab7751",
+          "seconds": 19.82
+        },
+        "lowres_depth.zip": {
+          "bytes": 164271889,
+          "sha256": "fa28e105bcd72c4ea486a00e081faa57800457bedfe421184312ea09f39f4fd2",
+          "seconds": 8.1
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1362596,
+          "sha256": "a269f153806a518495f529935529658269cc1a72e02ed5156bc253b4b7380ce0",
+          "seconds": 0.58
+        },
+        "lowres_wide.traj": {
+          "bytes": 110229,
+          "sha256": "9e70d06750a20e780fbb164afd0974a439a11d3903440f1c1be36c1618accfe8",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 590303045,
+      "frames_total": 6734,
+      "stride": 34,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41126777",
+      "visit_id": "382830",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 614566151,
+          "sha256": "117f46e3ee5d6484a341c8fe715d3a7a292704f951ba65ff2cad3fd7781a3c58",
+          "seconds": 7.05
+        },
+        "lowres_depth.zip": {
+          "bytes": 264765309,
+          "sha256": "b277503a0dade0fdea66c7c0467517aa89ab15f83fb4898b848c3404de16b033",
+          "seconds": 4.7
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1597898,
+          "sha256": "cb4cf8688fbcf441a0889af4e1ed91631b940423662bdbce24748fd8f72043a7",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 128533,
+          "sha256": "54475543b3a05429c560554904c4a2d95a9adc7727bcaabfbf03053892fb67d4",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 881057891,
+      "frames_total": 7894,
+      "stride": 40,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41126856",
+      "visit_id": "382853",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 189668560,
+          "sha256": "4b05913a4fc49f8a4981a18730e64c291604968808e6e89edfb3ad8532a2ca35",
+          "seconds": 1.91
+        },
+        "lowres_depth.zip": {
+          "bytes": 55758876,
+          "sha256": "755df35d8b6bb1411bd08711525b6ec6382c2d13f83654e9b571ad723b3b1067",
+          "seconds": 1.05
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 498518,
+          "sha256": "1b881a746007d476bc7bf51a5a014b33fbc9a3b52a4ff479e5b21e6bf0191dd6",
+          "seconds": 0.17
+        },
+        "lowres_wide.traj": {
+          "bytes": 39990,
+          "sha256": "757dea58d8b6a4259eae75f7152b29af8fd10442cd4de5bd53c25fa51f2e5cc9",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 245965944,
+      "frames_total": 2487,
+      "stride": 13,
+      "frames_kept": 192
+    },
+    {
+      "split": "train",
+      "video_id": "41126979",
+      "visit_id": "383239",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 263959654,
+          "sha256": "1161453204818e88b972411115c55c2390f3402cd4ea6887b1bfe0d6ebb22c02",
+          "seconds": 2.84
+        },
+        "lowres_depth.zip": {
+          "bytes": 102862006,
+          "sha256": "a161966fdff4f0394f1709700bbd430efe262709dab0311445fd36ec0d35bd00",
+          "seconds": 2.93
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 755740,
+          "sha256": "051b640728a0cf782754aabbe15c9b908eef266504c140234bd42f62d02a517c",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 60727,
+          "sha256": "a2b29c006d20adebae108500ae3a8596610737d53b57efe8ebfcc25d99a2d19b",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 367638127,
+      "frames_total": 3734,
+      "stride": 19,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41127000",
+      "visit_id": "383217",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 272292757,
+          "sha256": "46f6a8c91ff68c28aa3138fc60190f8cab90a23198779f3227775a29ee673fa8",
+          "seconds": 11.07
+        },
+        "lowres_depth.zip": {
+          "bytes": 123279966,
+          "sha256": "977ac9a5cb8593d8a054ceaca24109d39077eb4fdc89701a8308a5ec266d5b85",
+          "seconds": 6.28
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 919702,
+          "sha256": "44efa43a60a767b75eb782f073cbac00fc3d4dc71f395f5b0f1b1db8f7372845",
+          "seconds": 1.28
+        },
+        "lowres_wide.traj": {
+          "bytes": 74594,
+          "sha256": "3681fd6e15584e51454c90f10fc6f3a5fe61380ca74f7d5fe62bdbc8db40546f",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 396567019,
+      "frames_total": 4540,
+      "stride": 23,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41159458",
+      "visit_id": "381627",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 590161727,
+          "sha256": "19331a9ee2a4e9ef04f93794342d1542496a791c10469ab64eda70810cedb701",
+          "seconds": 23.73
+        },
+        "lowres_depth.zip": {
+          "bytes": 209327044,
+          "sha256": "029adc7ff7291abb7783a48d56633290511501b49437ff9285033047ac1fc940",
+          "seconds": 9.49
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1318449,
+          "sha256": "59d6772947cc0d85dd29cba3c53f4e7595be4f1ffb78ba16fc937fc93c6ed3fe",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 106205,
+          "sha256": "4a0ebccd4262f0fb8d4c5a93b04e069ca3823340393c1e46ddc1de152b9a24af",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 800913425,
+      "frames_total": 6512,
+      "stride": 33,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41159648",
+      "visit_id": "382440",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 561362023,
+          "sha256": "c85954e7efb3e8f06fc8e559579d435946b499a1e1ef8bab2ba12fc7719afb3c",
+          "seconds": 23.18
+        },
+        "lowres_depth.zip": {
+          "bytes": 232110931,
+          "sha256": "97cfbe3bf43fd2a47a103db8129c27c2c545641d8ffdce618ebdfce764f28212",
+          "seconds": 15.33
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1544893,
+          "sha256": "bda7319c4a3ecf408e5d4c3e1c92ef1826cb8f9c6a5a948dca9980234190c183",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 124177,
+          "sha256": "68ba8c94a909013445742cc4f40852335dd165838a2d8ff2e30568ed8573b4df",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 795142024,
+      "frames_total": 7554,
+      "stride": 38,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41159771",
+      "visit_id": "382318",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 445393715,
+          "sha256": "143887b92cab3ad2fbd9b07c8a3dd55e10e2ca4aaf012cc9c81824e5fb26f331",
+          "seconds": 7.82
+        },
+        "lowres_depth.zip": {
+          "bytes": 188685374,
+          "sha256": "38d9beac4800cfc6f75cb736c5f4e5892a02f72d4cd6ff79221a7586f8b1414c",
+          "seconds": 2.77
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1089472,
+          "sha256": "b8ffa72749658c954e450ff6f986402e4bf6c561d447dbcc8c75e12a5a4a83d6",
+          "seconds": 0.18
+        },
+        "lowres_wide.traj": {
+          "bytes": 87481,
+          "sha256": "898773bc1e750a2432dd540aeb737f5461ef1b1ec70488ef32f68c9639aa7a1b",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 635256042,
+      "frames_total": 5328,
+      "stride": 27,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41159828",
+      "visit_id": "382967",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 981443022,
+          "sha256": "7b8af949a02a1ba4352ce40faa3e400a2ce7936bab3cad5d49d77902a4232aff",
+          "seconds": 18.14
+        },
+        "lowres_depth.zip": {
+          "bytes": 388959853,
+          "sha256": "d50f8cd7f25b2ac28cf04843f29d71e379586e2774876e48fc1d598f87327be3",
+          "seconds": 6.02
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2390687,
+          "sha256": "35eacd00f4881e007db147cbd1db11794f29908447083ede1fe4bf11d7b5937c",
+          "seconds": 0.51
+        },
+        "lowres_wide.traj": {
+          "bytes": 193331,
+          "sha256": "93c3704fbc4b8bfdfff24154ad1abb2592adf6bea003390a8c6dacdeea54910a",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 1372986893,
+      "frames_total": 11690,
+      "stride": 59,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "41159863",
+      "visit_id": "382620",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 985228081,
+          "sha256": "f8407371c3ebd60e86a8d6f0de9e2f32c31c5d7d2ff823afa8d2b301b6272535",
+          "seconds": 40.49
+        },
+        "lowres_depth.zip": {
+          "bytes": 377720976,
+          "sha256": "1c76cdd172e9839789afc393803e8af47e4ed1ecb94e67461cfe266d21d4aaab",
+          "seconds": 17.6
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 2496299,
+          "sha256": "7b35d558a4867639bdab5cf0351f5fa721c4242ecac8899a22c68fd804babb7d",
+          "seconds": 1.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 200480,
+          "sha256": "cc599376b36fe4553215b5198ae7b2a69e09e45378bdfe76543bd2a84b1929cf",
+          "seconds": 0.2
+        }
+      },
+      "download_bytes": 1365645836,
+      "frames_total": 12213,
+      "stride": 62,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "41159870",
+      "visit_id": "382975",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 524427361,
+          "sha256": "bfe8d240b11950c34ae4b127609627eb3fa5a19969b303c462b01ef46436bb16",
+          "seconds": 23.56
+        },
+        "lowres_depth.zip": {
+          "bytes": 212700575,
+          "sha256": "104284795c834c00b9df47e6182db0f44451c5b8978a05d00214ada368ee9a15",
+          "seconds": 10.19
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1375665,
+          "sha256": "74cc0da11db362ecd930843eb41db0ce2d8db69d996aab3b28da258c652ec257",
+          "seconds": 0.52
+        },
+        "lowres_wide.traj": {
+          "bytes": 110806,
+          "sha256": "c6c558b4cd651775a2e9b7b772c2abe9a0e53045932be324ab1e58815cd92df3",
+          "seconds": 0.17
+        }
+      },
+      "download_bytes": 738614407,
+      "frames_total": 6728,
+      "stride": 34,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "41254940",
+      "visit_id": "383837",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 323519293,
+          "sha256": "b84145281ff2baafeae7e3da43f87e57441fc408b07a84a5ce25aaae50569b9c",
+          "seconds": 3.29
+        },
+        "lowres_depth.zip": {
+          "bytes": 126777453,
+          "sha256": "05c064968d5d1f0e79a31c3e17408f9617f80cb351c29848df795159c06b29cf",
+          "seconds": 1.97
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 825543,
+          "sha256": "3b4a9d1211b7ca2f23c0aa34e87c9a5a17d0eb3e0d2b0ea6fafcd2ffab5dd6c0",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 66256,
+          "sha256": "1121f0d630ceb1942c428bff99727a5460d6a8fb171404f2d3cbb8ee0c840874",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 451188545,
+      "frames_total": 4000,
+      "stride": 20,
+      "frames_kept": 200
+    },
+    {
+      "split": "train",
+      "video_id": "41291626",
+      "visit_id": "402851",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 340103665,
+          "sha256": "e01249f5e931bf2755c9bf4b6b71520b3ef789a90beb988c4371cf3aaf89e5f5",
+          "seconds": 33.2
+        },
+        "lowres_depth.zip": {
+          "bytes": 125987887,
+          "sha256": "e72e3fc923b946e8f6811feba84ded65e260b0d33f10d14bc1c6b369b34411ad",
+          "seconds": 6.99
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1004489,
+          "sha256": "0979dc3d01ad82016cff708dff56dd3eea3d3456dcd4ecb26cb2e236727c5542",
+          "seconds": 0.58
+        },
+        "lowres_wide.traj": {
+          "bytes": 81004,
+          "sha256": "2a0bfbf968a96255b51ae627791711ae3808082357565dcc97c96622625be22e",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 467177045,
+      "frames_total": 5008,
+      "stride": 26,
+      "frames_kept": 193
+    },
+    {
+      "split": "train",
+      "video_id": "41291639",
+      "visit_id": "402848",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 201250217,
+          "sha256": "d7284966dae51899b1cdc8bcff3542e8a2cd5e4a4ac59063d96164a993e592be",
+          "seconds": 2.84
+        },
+        "lowres_depth.zip": {
+          "bytes": 68378235,
+          "sha256": "530ec6140976f8a2d27b484bb7facf1791350ba26740dd676a992b53f9a7f3c6",
+          "seconds": 1.16
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 631712,
+          "sha256": "cc9a92da372ffcf941aa27de85d01fcb80ea8c79cf7970c96f17698400019f03",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 51053,
+          "sha256": "d033831e430f264a64d27b5247759cab6b1dec2edc88b2dc57eb76b663fc8d44",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 270311217,
+      "frames_total": 3125,
+      "stride": 16,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "41418135",
+      "visit_id": "416418",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 183158243,
+          "sha256": "1d0c59993722e252f41966d770500731c42c6868081f828439b72ee25ddb9568",
+          "seconds": 10.5
+        },
+        "lowres_depth.zip": {
+          "bytes": 95799223,
+          "sha256": "081ed15e9342c93fad54fd20961aca7e45435b2d10cfae3eb0db432b79e0dced",
+          "seconds": 3.71
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 644725,
+          "sha256": "d1e8a57d4cc9382cb093600d1f94d07fef73e4288ce55c6fdc7642aa6634edf9",
+          "seconds": 0.58
+        },
+        "lowres_wide.traj": {
+          "bytes": 52237,
+          "sha256": "320069a33fedff2ef1e212b94ebb2998daf273ae30b6eef7eada0a7abc0205ba",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 279654428,
+      "frames_total": 3215,
+      "stride": 17,
+      "frames_kept": 190
+    },
+    {
+      "split": "train",
+      "video_id": "42444503",
+      "visit_id": "421065",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 336062293,
+          "sha256": "8e0625107498d8fedea4f4d8df5459b82c911d909676cc43a4eacfd0482747a0",
+          "seconds": 6.91
+        },
+        "lowres_depth.zip": {
+          "bytes": 122985721,
+          "sha256": "c932a4c442269fabefeed1c3aadef3b2583ea94b29b6a52301b2be15ec804b33",
+          "seconds": 2.38
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 999139,
+          "sha256": "fa66826b1a5823d1d798cc2043531c0c9335b08f720f8012787e6a20f00d3d84",
+          "seconds": 0.02
+        },
+        "lowres_wide.traj": {
+          "bytes": 82162,
+          "sha256": "25b4d13f57a7f7a0f70dba76413163d5c4199a1791eff2c288db8df63075cacb",
+          "seconds": 0.01
+        }
+      },
+      "download_bytes": 460129315,
+      "frames_total": 4937,
+      "stride": 25,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "42444511",
+      "visit_id": "421063",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 208053637,
+          "sha256": "d0dc0b3de376300b35757adfd9ca7043cd100d97381d4a2c0c3fb63ec2126f3e",
+          "seconds": 8.7
+        },
+        "lowres_depth.zip": {
+          "bytes": 76629010,
+          "sha256": "1aeca62e9c4769a528277e40fbc3a9e6c3ad7d2cf3a5a8579d75b24bc55dd22c",
+          "seconds": 2.38
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 641257,
+          "sha256": "268eacd3ea35f8095d17957ad86ef406b9444abd09913c6a6d8ebf2fa63fdb17",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 51500,
+          "sha256": "fcbab76228b98b4bdb856650883c1940a93673027316759091d139199c80a897",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 285375404,
+      "frames_total": 3166,
+      "stride": 16,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "42444514",
+      "visit_id": "421061",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 297291078,
+          "sha256": "a05baa3f4f6ca81bf791046655f909a0452900cf66041d5932570631ca966e07",
+          "seconds": 14.29
+        },
+        "lowres_depth.zip": {
+          "bytes": 113418541,
+          "sha256": "92c85973babcf83faff129a1ab395a0a408bca6472f19ddf7164f689d46a85f2",
+          "seconds": 1.93
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 948546,
+          "sha256": "ebd0733931785c01fbbe8e8dc19cf708f80331cdc235eca318f82ffee0931569",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 76764,
+          "sha256": "0cad874eda109f8097fe912b5376ad3d5f44f95f2f424fae7dd953156887ed2e",
+          "seconds": 0.84
+        }
+      },
+      "download_bytes": 411734929,
+      "frames_total": 4684,
+      "stride": 24,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "42444574",
+      "visit_id": "421062",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 346305836,
+          "sha256": "d9d5bfa78341ae9c22cbf97ddb8227c2f19aae20fbd87ae4e2a69bb18fd2c0bd",
+          "seconds": 20.79
+        },
+        "lowres_depth.zip": {
+          "bytes": 138133647,
+          "sha256": "10113e8e5ad663a6ca93951544660f0b0bbbdb4db4f7eb607b0cc6275bd147fd",
+          "seconds": 7.21
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 971300,
+          "sha256": "0715c8cb233fc3988882ad62f6f46fce21248d7d93d31cd21707a6ef58b9f244",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 77493,
+          "sha256": "f7ec5b55fb10877fa5521fc2b08bc1241486b3c7bb5b3f31a20feb70a14607ea",
+          "seconds": 0.82
+        }
+      },
+      "download_bytes": 485488276,
+      "frames_total": 4752,
+      "stride": 24,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "42444791",
+      "visit_id": "421012",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 312533895,
+          "sha256": "005d8b59ec408095cff437dd8ced9de3ab55c34c4bbb7d331b1aacfb886fc186",
+          "seconds": 14.81
+        },
+        "lowres_depth.zip": {
+          "bytes": 116605479,
+          "sha256": "2252a6a1241d79b2004836a8d80c28b0e156e1871ac5bc0c0e0fa5ce3866c44a",
+          "seconds": 3.61
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1071112,
+          "sha256": "d41c588291b5186a3e7cfab11c66b4a762c47afd96c6a12f7a46663f8231276b",
+          "seconds": 0.2
+        },
+        "lowres_wide.traj": {
+          "bytes": 86489,
+          "sha256": "8c8d11c4e73f89a25ceb5f14797207854587633f771e113046bc76facb791c8f",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 430296975,
+      "frames_total": 5238,
+      "stride": 27,
+      "frames_kept": 194
+    },
+    {
+      "split": "train",
+      "video_id": "42444821",
+      "visit_id": "421255",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 149414641,
+          "sha256": "ff16c8ec9e52e7a4eacfe745defee64f89f8466221b6797e1f1bfbef75b0b9c3",
+          "seconds": 5.81
+        },
+        "lowres_depth.zip": {
+          "bytes": 59133467,
+          "sha256": "fac6c6ce4e7b7df220e2bfe20bc33690384d28c57d9ce06103731abdc2afe9a8",
+          "seconds": 4.04
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 527560,
+          "sha256": "9bb1ef0830022eca2218897dd8ff27f1ec5ef233da73feef3164f2594672c630",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 42194,
+          "sha256": "211bd2542936277aca679112ad6e266ee396cdc7d33e0d453a623fe9aeea4d04",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 209117862,
+      "frames_total": 2578,
+      "stride": 13,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "42444834",
+      "visit_id": "421251",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 146537958,
+          "sha256": "06e20159eeb0bac80fecd519d1c14472c63f2ef199a564bd63bf5fd965b25f87",
+          "seconds": 7.03
+        },
+        "lowres_depth.zip": {
+          "bytes": 49943492,
+          "sha256": "c0fd075dade859a68cf0609179f2fb937a56093d379da644379307b5bb6cf499",
+          "seconds": 4.33
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 462877,
+          "sha256": "d98feed692b210961ad97a078439a4f54306c36ad264a658907d3876888b2ad2",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 37491,
+          "sha256": "bdb646d3ec3b6f3a095beb6fca921c2e3c9277908f059a5574b8949e59e75b0e",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 196981818,
+      "frames_total": 2263,
+      "stride": 12,
+      "frames_kept": 189
+    },
+    {
+      "split": "train",
+      "video_id": "42444858",
+      "visit_id": "421009",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 217136437,
+          "sha256": "080a8ac2cb50c8d3c1e38e0ee3f1a05c575b5dbb37b4608557e136de49b9e840",
+          "seconds": 9.28
+        },
+        "lowres_depth.zip": {
+          "bytes": 97543959,
+          "sha256": "ccaf15ce5d19959b6a1b325aff8a4d084ed7e17ec3b3186c34d712d4577a56da",
+          "seconds": 2.8
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 662123,
+          "sha256": "346406470bcd431e0eb2a10f367537931e6e933f481fc76252eacbf4c9e80c84",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 53051,
+          "sha256": "4cbe266b1faefcea5a97fff70d65a4998ab07cf9972da5620d8e7b9b8916e3d7",
+          "seconds": 0.16
+        }
+      },
+      "download_bytes": 315395570,
+      "frames_total": 3239,
+      "stride": 17,
+      "frames_kept": 191
+    },
+    {
+      "split": "train",
+      "video_id": "42444866",
+      "visit_id": "421006",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 210256734,
+          "sha256": "ade227841eaf85fe058838dfb868ed16c98dd783500568d2dc0c3045830eccee",
+          "seconds": 80.07
+        },
+        "lowres_depth.zip": {
+          "bytes": 97880861,
+          "sha256": "7b5d2da9adb10f3c08fafa82a977000e0680f54a081a120577f7d04152c7e73a",
+          "seconds": 5.7
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 596677,
+          "sha256": "e0478e3aa834cd7421366a9447a36f0ea425dde8b32c8bb1b174f4c86cc0736b",
+          "seconds": 1.17
+        },
+        "lowres_wide.traj": {
+          "bytes": 47932,
+          "sha256": "87e531b61746960022c2825b7c0c07b198678f109a876c5fb230c900ed7345e6",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 308782204,
+      "frames_total": 2919,
+      "stride": 15,
+      "frames_kept": 195
+    },
+    {
+      "split": "train",
+      "video_id": "42444873",
+      "visit_id": "421002",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 400358046,
+          "sha256": "ad5c0a67ab55c7436ce179e5412b673f62648f6984d9494113b00fa1e54360ab",
+          "seconds": 47.82
+        },
+        "lowres_depth.zip": {
+          "bytes": 162627316,
+          "sha256": "b489d8610e5715df794caffd6741babc5f9eb7841b42f4b33c73ca4c5a0d194d",
+          "seconds": 5.38
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1078806,
+          "sha256": "16dc37ab11333451080f1dd3aff1209d81ff32b62576a1dce5be42cad174da5c",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 86170,
+          "sha256": "ef57ef397b34706fa573fa5f4dc04bdd344955ffbeb4e76482270261f1e7f2b8",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 564150338,
+      "frames_total": 5273,
+      "stride": 27,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "42444883",
+      "visit_id": "421264",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 225034751,
+          "sha256": "a3977ae5bd373a0d41a9b69a9ae858eb3e2fcb17ae7ec815404be0f27eb50bb3",
+          "seconds": 3.1
+        },
+        "lowres_depth.zip": {
+          "bytes": 78922308,
+          "sha256": "6d04f8e752f70ce472110e3ab22411a615fab5b35937031b798322bdd3eda2da",
+          "seconds": 1.59
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 655833,
+          "sha256": "18f13ba09834de0889da36cf62c6e69a292fbe3ff929c75b47d7ddf54230b913",
+          "seconds": 0.49
+        },
+        "lowres_wide.traj": {
+          "bytes": 52671,
+          "sha256": "5ecbc49c4aef48a08cce7d0e16544c1d62157b1b0ce4438c27531d53be04e554",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 304665563,
+      "frames_total": 3175,
+      "stride": 16,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "42444891",
+      "visit_id": "421260",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 421693195,
+          "sha256": "1a09baaf99e9576ee7b5516900d0cd67368702b4b4a319aa0f78da7c2fe14d57",
+          "seconds": 18.66
+        },
+        "lowres_depth.zip": {
+          "bytes": 188281998,
+          "sha256": "e2722d549164cb588212e3c7d4494e2600263fd3f2c6c511109996d88e71fd09",
+          "seconds": 8.67
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1343279,
+          "sha256": "cb0708168fb9cca9962202e99b98fa592e77f1163917ec289904ede20bc14d8e",
+          "seconds": 1.26
+        },
+        "lowres_wide.traj": {
+          "bytes": 105913,
+          "sha256": "381e93c6825d8fffb762942040514094da5192eded7e7682610a2d60774f4231",
+          "seconds": 0.24
+        }
+      },
+      "download_bytes": 611424385,
+      "frames_total": 6503,
+      "stride": 33,
+      "frames_kept": 198
+    },
+    {
+      "split": "train",
+      "video_id": "42444904",
+      "visit_id": "421256",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 277333740,
+          "sha256": "9c572d282794c899bab93a8f7bf0564885c53a38fdb05998ac8cf469c7e86960",
+          "seconds": 5.37
+        },
+        "lowres_depth.zip": {
+          "bytes": 128576647,
+          "sha256": "3216233cdb63a76e71d29e35ca173ebe48e7f0d248b1e98869c4daf96be5c1d4",
+          "seconds": 3.45
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 921607,
+          "sha256": "e586bb62dbf8a0c9515ff6d46b9806db7447ed18d2f5cf74482a3ae2406dd617",
+          "seconds": 0.19
+        },
+        "lowres_wide.traj": {
+          "bytes": 73182,
+          "sha256": "a1762c68ce695870b67a9c0b44b7311deb86fa40df980ce77cb1758a1fa5c8f3",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 406905176,
+      "frames_total": 4461,
+      "stride": 23,
+      "frames_kept": 194
+    },
+    {
+      "split": "train",
+      "video_id": "42445002",
+      "visit_id": "421770",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 329511684,
+          "sha256": "9cda3d9e44e4e87e06da3c205b17ec04fc54bfc3a6e5339cce62b0160b55fa47",
+          "seconds": 24.28
+        },
+        "lowres_depth.zip": {
+          "bytes": 136524582,
+          "sha256": "fd280e4f47c7ba89ca3e224ffe63f1c26a539f19d91e080d0677bc0151a9c595",
+          "seconds": 6.6
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 882303,
+          "sha256": "15ec5090dbf9c61b9c4e1ccbea32dc1bebf20f65a8a5354ed8ff85bbd3ec9cd7",
+          "seconds": 1.29
+        },
+        "lowres_wide.traj": {
+          "bytes": 70741,
+          "sha256": "bafa6fb9aa2b3a56997513c4378ffc5bbf4e859825663353cdcd60655be46b5a",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 466989310,
+      "frames_total": 4315,
+      "stride": 22,
+      "frames_kept": 197
+    },
+    {
+      "split": "train",
+      "video_id": "42445051",
+      "visit_id": "421656",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 369040807,
+          "sha256": "eef9710552021119b17671ec5b3349c9aa26cf2a79c5d378598d627f4bb6c8ab",
+          "seconds": 29.7
+        },
+        "lowres_depth.zip": {
+          "bytes": 136833103,
+          "sha256": "37c0ca6e9ceabd6ad52f26da58dc5c9d1dac63c1f905b5bebba6dd0c5ec1af0a",
+          "seconds": 5.99
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 965184,
+          "sha256": "36bfbd7e551a760670ccec1c908cb50e1eb6283641813565f88af64bfb4a6989",
+          "seconds": 0.59
+        },
+        "lowres_wide.traj": {
+          "bytes": 78145,
+          "sha256": "3fd7a0bdc15409b5374b2bb7a133896fabb52fb93e386407935a2a6e71af291e",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 506917239,
+      "frames_total": 4768,
+      "stride": 24,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "42445147",
+      "visit_id": "420678",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 227536586,
+          "sha256": "1200c4529dbafaa9b405bc47d24ddeed2974e6d460227cfb8000d65f60841a05",
+          "seconds": 16.1
+        },
+        "lowres_depth.zip": {
+          "bytes": 101890302,
+          "sha256": "9eb0a47be40b3b0012ea45842752f69465b8c93f6f219e6203d73c68ce8e138d",
+          "seconds": 5.91
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 692746,
+          "sha256": "051331e119fbe168d3a09a489de31576836da66352172c0aee3f1d69ce881226",
+          "seconds": 1.29
+        },
+        "lowres_wide.traj": {
+          "bytes": 55407,
+          "sha256": "0eba91a9d282b10a8791c40a02fcf349fdd6c01d9b6eb6096be4c1e68c2ff890",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 330175041,
+      "frames_total": 3418,
+      "stride": 18,
+      "frames_kept": 190
+    },
+    {
+      "split": "train",
+      "video_id": "42445428",
+      "visit_id": "421391",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 175190804,
+          "sha256": "4b5514074a02f03305bcf860b09548bbb1c9de2d4bef06cd81b26dc06ad678bc",
+          "seconds": 8.27
+        },
+        "lowres_depth.zip": {
+          "bytes": 55426706,
+          "sha256": "9dfa68378082552d6bfac3cf8d7d2f1c0c86b304dcacc74bc65ba3aec2b00b6b",
+          "seconds": 3.54
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 477413,
+          "sha256": "892a536b470b5446899a9a1a6697c43a47427dd759b565fc6d1636aa356e8a73",
+          "seconds": 0.23
+        },
+        "lowres_wide.traj": {
+          "bytes": 38215,
+          "sha256": "fb4f1d91b6a7c0255f9fe6a1de72c8d7da25704a0386a80ea829cb8ca8c4b8d1",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 231133138,
+      "frames_total": 2312,
+      "stride": 12,
+      "frames_kept": 193
+    },
+    {
+      "split": "train",
+      "video_id": "42445444",
+      "visit_id": "421386",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 138462938,
+          "sha256": "59fabef00dc92eccc5ddcaa2bbc3e683479403bc6d9d052e73bb717730eda405",
+          "seconds": 6.79
+        },
+        "lowres_depth.zip": {
+          "bytes": 47854229,
+          "sha256": "9dae465803a0199498fdbc8b8573715d60b7f5d2423cebe371bd324d33cab016",
+          "seconds": 3.25
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 403617,
+          "sha256": "da1cd799350850a48e2944e3732e57ae04cb2b03699b0c158dc4d274efd42997",
+          "seconds": 1.14
+        },
+        "lowres_wide.traj": {
+          "bytes": 32269,
+          "sha256": "3e3e5d6fddc0672653e56962799c7f7ecf4706dcf1256e67ab70d741f369255f",
+          "seconds": 0.18
+        }
+      },
+      "download_bytes": 186753053,
+      "frames_total": 1955,
+      "stride": 10,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "42445476",
+      "visit_id": "421379",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 138316282,
+          "sha256": "0eedc163459c397e7d9e74e41dcaa10399c5aca81f6128bca1f78aed58759de4",
+          "seconds": 6.52
+        },
+        "lowres_depth.zip": {
+          "bytes": 57029760,
+          "sha256": "cf82ee897c2933128ae1c1fa8cb2f5aa805b7034c412c26b3ee2668b36c8b460",
+          "seconds": 3.73
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 493527,
+          "sha256": "e5658694d62bbb3e5bf3942f99bcc965906eb0d086ad54347f29455c1f2df61b",
+          "seconds": 0.48
+        },
+        "lowres_wide.traj": {
+          "bytes": 39360,
+          "sha256": "16c005d8fb6fb2dd8565bc44ec8aeacbfcd184d7dd2d7b925586795c1522029b",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 195878929,
+      "frames_total": 2389,
+      "stride": 12,
+      "frames_kept": 200
+    },
+    {
+      "split": "train",
+      "video_id": "42445494",
+      "visit_id": "421853",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 155041801,
+          "sha256": "ff12dae326c2933b8a404dc2f76a1c0c0c5b3c5b87b7d820e0390a7c9364acd7",
+          "seconds": 9.3
+        },
+        "lowres_depth.zip": {
+          "bytes": 53709895,
+          "sha256": "300596a405c0e8783f2a43eab5ac69efe2b2d06c987290dabe6298ffd8849738",
+          "seconds": 1.8
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 444256,
+          "sha256": "bd3dbade71e34fc2b07fc5ef7b792c084b8b8255f439ed31a75c5e5cb75d5ca4",
+          "seconds": 1.13
+        },
+        "lowres_wide.traj": {
+          "bytes": 35697,
+          "sha256": "03b0510a5f74014865035e1d11cfecb5ea471868727838f01985999b458d7212",
+          "seconds": 0.66
+        }
+      },
+      "download_bytes": 209231649,
+      "frames_total": 2149,
+      "stride": 11,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "42445633",
+      "visit_id": "421657",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 224418176,
+          "sha256": "c1c906616b3ea7a9b82886cb4c5567afaa72f424cf7b4d1f079635862c933254",
+          "seconds": 16.1
+        },
+        "lowres_depth.zip": {
+          "bytes": 94629429,
+          "sha256": "b12f1755dc5e57bbdd0586ada2367bb27905c7b46a66e344386cfbf54b7d2e6e",
+          "seconds": 5.79
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 617700,
+          "sha256": "b247ffe07d5df182729750531ec3c31e7d73c209e31167a9aef4c2025df6e947",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 49865,
+          "sha256": "5e7d1119beee02c5febe5c768fa92f410b2a38add01891a277c64257b581de5f",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 319715170,
+      "frames_total": 3022,
+      "stride": 16,
+      "frames_kept": 189
+    },
+    {
+      "split": "train",
+      "video_id": "42445728",
+      "visit_id": "421616",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 276334700,
+          "sha256": "9d234137aa07583d899876228d9daf2d2b64275a88c1d7c6c2f26fd901023e01",
+          "seconds": 12.9
+        },
+        "lowres_depth.zip": {
+          "bytes": 95871434,
+          "sha256": "08138c72741d0982f0c9d9f7dfac5e1d6b6ce5f67aea300c1c9563bf71f19cb8",
+          "seconds": 2.06
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 771444,
+          "sha256": "565681cd68eeb95da4878f7fd30d065120c0249bee76ad38c182ac9894d0efec",
+          "seconds": 0.18
+        },
+        "lowres_wide.traj": {
+          "bytes": 61634,
+          "sha256": "19f7417ef5bc9246decf0acaa3fc23bc9536e8439924ea89134aed5d1f56718b",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 373039212,
+      "frames_total": 3775,
+      "stride": 19,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "42445745",
+      "visit_id": "421593",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 473337294,
+          "sha256": "fce65440410ac6e3bbcce5d0b80a2388f11554534176348a565a8b8c64045f84",
+          "seconds": 23.03
+        },
+        "lowres_depth.zip": {
+          "bytes": 148983140,
+          "sha256": "5ed7a2a1f1a5f7169c0352a6ecbbbe562cb530366183dcfe6b3975c5c6179afd",
+          "seconds": 7.21
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1316515,
+          "sha256": "ab143bff2f700c817fc905ab9016ea4c7079dbcad25e45132864073f2ddc2b67",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 105171,
+          "sha256": "b8e7ca0b3692d764e38c4c761348b2f91ac5b0b05964da8f3de753d81d09798d",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 623742120,
+      "frames_total": 6439,
+      "stride": 33,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "42445884",
+      "visit_id": "422009",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 109123869,
+          "sha256": "94e7954bced16eb5ee54df13c9815e0281c84eea774ea1def8f0c6b89df7493a",
+          "seconds": 5.87
+        },
+        "lowres_depth.zip": {
+          "bytes": 38630094,
+          "sha256": "53b137dea94edd50460baaf581bba5a8a8b482b569dbe5e1fe99071d1f9779c0",
+          "seconds": 3.11
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 360100,
+          "sha256": "554046030904bc5fbe600140db7d29c3627ff1716f0e95fbbb59244014099691",
+          "seconds": 1.0
+        },
+        "lowres_wide.traj": {
+          "bytes": 29094,
+          "sha256": "a8dafee38d0bf0aab148a90b3c47965d5ba24e1432fae6f31037f8f9e4804563",
+          "seconds": 0.47
+        }
+      },
+      "download_bytes": 148143157,
+      "frames_total": 1761,
+      "stride": 9,
+      "frames_kept": 196
+    },
+    {
+      "split": "train",
+      "video_id": "42445999",
+      "visit_id": "422010",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 435429240,
+          "sha256": "b04e77c3b20d4dd75f61dd855b9b1f8b4057b8f853f43ed3839a4f7b5cfa3b62",
+          "seconds": 23.78
+        },
+        "lowres_depth.zip": {
+          "bytes": 143569438,
+          "sha256": "0fce7b132f23723f5f266fca2235800c45a1263e4dbbf2385494dd3f9de5a576",
+          "seconds": 4.28
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 1147087,
+          "sha256": "f20ef9591fe7ef98ef426f803ff9b0d4f9d6db0c450e641e3ebc340131ecfed8",
+          "seconds": 1.29
+        },
+        "lowres_wide.traj": {
+          "bytes": 92331,
+          "sha256": "d13464d9e188eb6832720434c6720d9f6fa1298666fbc3cf29f9c7a5a315753d",
+          "seconds": 0.48
+        }
+      },
+      "download_bytes": 580238096,
+      "frames_total": 5553,
+      "stride": 28,
+      "frames_kept": 199
+    },
+    {
+      "split": "train",
+      "video_id": "42446017",
+      "visit_id": "422007",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 187395577,
+          "sha256": "7115a97c30103910132c8fa03403fea74459539541746cd5a5f61f7f3a493155",
+          "seconds": 9.3
+        },
+        "lowres_depth.zip": {
+          "bytes": 76204009,
+          "sha256": "7ba856e780945b400e30d79fec42321b2484c345d3e7a9ae8f7270517c1674e1",
+          "seconds": 2.3
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 555123,
+          "sha256": "78ab4558dc048cf3e4c184e627c1031181ca77053a9a453f842900e5d5438e6b",
+          "seconds": 1.18
+        },
+        "lowres_wide.traj": {
+          "bytes": 45147,
+          "sha256": "9e179f180a27ee1b28abf49a09fd18f5a2e9603e8a950fc29d3286d248ca9185",
+          "seconds": 0.63
+        }
+      },
+      "download_bytes": 264199856,
+      "frames_total": 2688,
+      "stride": 14,
+      "frames_kept": 192
+    },
+    {
+      "split": "train",
+      "video_id": "42446031",
+      "visit_id": "422006",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 287491205,
+          "sha256": "981221316562a8aae59e06baa32ebf4058b8e09ba29b327e7d030b3f3d264b6b",
+          "seconds": 33.61
+        },
+        "lowres_depth.zip": {
+          "bytes": 107157268,
+          "sha256": "72dbe2a446b2c1a8a35c2b65a83c1b028b333778be8dab5836cd740b6c8265bc",
+          "seconds": 3.02
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 838598,
+          "sha256": "4a468efab3d4486c82389fe158254b329988fdd404df583352257abf719bd25d",
+          "seconds": 1.31
+        },
+        "lowres_wide.traj": {
+          "bytes": 68442,
+          "sha256": "461e54cb66556f8c775dfe40ea994d0c8a89dcefc901340a4f077a0b8de71e14",
+          "seconds": 0.78
+        }
+      },
+      "download_bytes": 395555513,
+      "frames_total": 4062,
+      "stride": 21,
+      "frames_kept": 194
+    },
+    {
+      "split": "train",
+      "video_id": "42446080",
+      "visit_id": "421948",
+      "fold": "Training",
+      "assets": {
+        "lowres_wide.zip": {
+          "bytes": 201823670,
+          "sha256": "22c80379728af5cb43d37932147b069d4ab09db4e0d05189be4aa6ca84685556",
+          "seconds": 12.59
+        },
+        "lowres_depth.zip": {
+          "bytes": 74123501,
+          "sha256": "89fc6f88b46ada124bc10646d3813441e39c1a4d80f345137dba7dc1bfa355ef",
+          "seconds": 5.58
+        },
+        "lowres_wide_intrinsics.zip": {
+          "bytes": 582266,
+          "sha256": "5034bc9ec3837c77d0de049fb90a37af434dde1873556b7c1ba4789dd689b1a1",
+          "seconds": 0.5
+        },
+        "lowres_wide.traj": {
+          "bytes": 46976,
+          "sha256": "094b97f8ad29ef81c05c3c60c89cf28d2be21151775b475e4dea81405e20a1d6",
+          "seconds": 0.49
+        }
+      },
+      "download_bytes": 276576413,
+      "frames_total": 2818,
+      "stride": 15,
+      "frames_kept": 188
+    }
+  ]
+}
